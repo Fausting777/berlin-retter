@@ -71,11 +71,25 @@
     const date=value('appt_date');
     const t=localNow();
     const timing=appointment?[date?date.split('-').reverse().join('.'): '',value('appt_time')].filter(Boolean).join(' '):(manualPeriod?pick('period'):[t.day+'.'+t.month+'.'+t.year,t.hour+':'+t.minute,pick('period')].filter(Boolean).join(' · '));
-    // Comparison and breakdown rows are not the client's selected quote.
     const total=result.querySelector('.result-price')?.textContent.trim();
     const main=result.querySelector('.result-main')?.textContent.trim();
-    const price=total||main||c[6];
     const label=root.querySelector('.result-label')?.textContent.trim();
+    // With no single selected quote, send each displayed option with its label,
+    // never a single definitive amount for an unspecified construction or area.
+    let group='';
+    const options=[];
+    if (!total && !main) {
+      for (const row of result.children) {
+        if (row.classList.contains('result-group-title')) {
+          group=row.textContent.trim();
+        } else if (row.classList.contains('result-row')) {
+          const key=row.querySelector('span')?.textContent.trim();
+          const amount=row.querySelector('strong')?.textContent.trim();
+          if (key && amount) options.push([group,key].filter(Boolean).join(' / ')+': '+amount);
+        }
+      }
+    }
+    const price=total||main||(options.length?[label,...options].filter(Boolean).join(' | '):c[6]);
     const suffix=total&&label?' ('+label+(appointment?'; '+c[11]:'')+')':'';
     const msg=[c[0],job&&c[1]+': '+[job,...details].join(' · '),place&&c[2]+': '+place,timing&&(appointment?c[3]:c[4])+': '+timing+' ('+c[12]+')',c[5]+': '+price+suffix,appointment&&c[7]].filter(Boolean).join('\n');
     const encoded=encodeURIComponent(msg);
@@ -89,6 +103,7 @@
   const refresh=()=>{autoPeriod();updateDrafts();};
   form.addEventListener('input',refresh);
   form.addEventListener('change',refresh);
+  new MutationObserver(updateDrafts).observe(result,{childList:true,subtree:true,characterData:true});
   root.querySelector('.calc-postcode-matches')?.addEventListener('click',refresh);
   for (const link of [wa,sms]) link.addEventListener('click',refresh,{capture:true});
   clip.addEventListener('click',async()=>{

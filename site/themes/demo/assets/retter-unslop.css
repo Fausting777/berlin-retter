@@ -1,0 +1,20 @@
+/* Minimal edits to the existing black/red RETTER hero. */
+.retter-home-hero .retter-hero-question {
+  display:block;
+  color:#ff4548;
+  font-size:clamp(2rem,4.2vw,3.3rem);
+  margin-block:.14em .22em;
+}
+.retter-home-hero .retter-hero-prices > div {
+  background:#131313;
+  border-color:#474747;
+  border-radius:8px;
+}
+.retter-home-hero .retter-hero-terms { color:#eee; }
+.retter-home-hero .retter-main-call { animation:none; min-height:48px; }
+@media (max-width:767px) {
+  .retter-home-hero .retter-hero-prices > div {
+    padding:4px 8px;
+    margin-bottom:4px;
+  }
+}

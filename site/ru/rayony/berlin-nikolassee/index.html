@@ -1,0 +1,578 @@
+<!doctype html><html lang="ru"><head><meta name="robots" content="noindex,nofollow"><meta http-equiv="Content-Security-Policy" content="form-action &apos;none&apos;; connect-src &apos;self&apos;"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Вскрытие замков: Николасзе | RETTER</title><meta name="description" content="Николасзе: круглосуточное вскрытие дверей. Стандартная захлопнувшаяся дверь днём 85 € с выездом. Рассчитайте стоимость для своего случая.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="RETTER Berlin">
+<meta property="og:url" content="https://berlin-retter.de/ru/rayony/berlin-nikolassee">
+<meta property="og:title" content="Вскрытие замков: Николасзе | RETTER">
+<meta property="og:description" content="Николасзе: круглосуточное вскрытие дверей. Стандартная захлопнувшаяся дверь днём 85 € с выездом. Рассчитайте стоимость для своего случая.">
+<meta property="og:image" content="https://berlin-retter.de/storage/app/media/retter-link-preview-berlin-v1.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Логотип службы вскрытия замков RETTER Berlin">
+<link rel="canonical" href="https://berlin-retter.de/ru/rayony/berlin-nikolassee"><link rel="alternate" hreflang="de" href="https://berlin-retter.de/berlin-nikolassee"><link rel="alternate" hreflang="ru" href="https://berlin-retter.de/ru/rayony/berlin-nikolassee"><link rel="alternate" hreflang="en" href="https://berlin-retter.de/en/areas/berlin-nikolassee"><link rel="alternate" hreflang="x-default" href="https://berlin-retter.de/berlin-nikolassee"><link rel="icon" href="/storage/app/media/favicon.ico"><link rel="stylesheet" href="/themes/demo/assets/retter-district-locale-v1.css"><link rel="stylesheet" href="/themes/demo/assets/retter-district-compact-v1.css"></head><body class="retter-local-multilingual">
+<style id="retter-calculator-reserve">
+@media (scripting: enabled) { #retter-calculator-mount:empty { min-block-size: 760px; } }
+@media (scripting: enabled) and (max-width: 900px) { #retter-calculator-mount:empty { min-block-size: 1000px; } }
+</style>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { 
+        threshold: 0.1 
+    });
+
+    const secondarySections = document.querySelectorAll("section.hero ~ section");
+    secondarySections.forEach(section => observer.observe(section));
+});
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const modal = {
+        overlay: document.getElementById("modal-overlay"),
+        text: document.getElementById("modal-text"),
+        close: document.querySelector(".modal-close")
+    };
+
+    if (!modal.overlay || !modal.text) return;
+
+    const closeModal = () => {
+        modal.overlay.classList.remove("active");
+        document.body.classList.remove("buttons-hidden");
+    };
+
+    document.body.addEventListener("click", (e) => {
+        const target = e.target.closest(".dotted-underline, .city-fly");
+
+        if (!target || modal.overlay.contains(target)) return;
+
+        if (target.classList.contains("dotted-underline")) {
+            const term = target.innerHTML.trim();
+            const info = window.modalExplanations?.[term] || "Keine Info verfügbar.";
+            modal.text.innerHTML = info;
+        }
+
+        modal.overlay.classList.add("active");
+        document.body.classList.add("buttons-hidden");
+    });
+
+    modal.overlay.addEventListener("click", (e) => {
+        e.stopPropagation();
+        if (e.target === modal.overlay) closeModal();
+    });
+
+    modal.text.addEventListener("click", (e) => e.stopPropagation());
+
+    modal.close?.addEventListener("click", (e) => {
+        e.stopPropagation();
+        closeModal();
+    });
+
+    window.addEventListener("scroll", () => {
+        if (modal.overlay.classList.contains("active")) closeModal();
+    }, { passive: true });
+});
+</script>
+
+<style>
+.nav-dropdown:hover .dropdown-content { 
+    display: block !important; 
+}
+
+.dropdown-content::-webkit-scrollbar {
+    width: 6px; 
+}
+
+.dropdown-content::-webkit-scrollbar-thumb {
+    background-color: #e31e24; 
+    border-radius: 10px;
+}
+
+.dropdown-content::-webkit-scrollbar-track {
+    background: transparent; 
+}
+
+.slow-blink {
+    width: 10px;
+    height: 10px;
+    background-color: #2ecc71;
+    border-radius: 50%;
+    animation: slowBlink 3s infinite ease-in-out;
+}
+
+@keyframes slowBlink {
+    0% { opacity: 1; }
+    50% { opacity: 0.3; }
+    100% { opacity: 1; }
+}
+
+.lang-switcher {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: 18px;
+}
+
+.lang-switcher a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.95rem;
+    opacity: 0.85;
+    transition: 0.2s ease;
+}
+
+.lang-switcher a:hover {
+    opacity: 1;
+    color: #fff;
+    text-decoration: underline;
+}
+
+.lang-switcher .active-lang {
+    opacity: 1;
+    text-decoration: underline;
+}
+
+.lang-divider {
+    color: rgba(255,255,255,0.55);
+}
+
+.mobile-lang-box {
+    display: none;
+    padding: 15px 0;
+    border-bottom: 1px solid #565656;
+}
+
+.mobile-lang-box .lang-switcher {
+    margin-left: 0;
+}
+
+@media (max-width: 900px) {
+    .desktop-lang-switcher {
+        display: none !important;
+    }
+
+    .mobile-lang-box {
+        display: block;
+    }
+}
+
+.top-bar {
+    display: flex;
+    align-items: center;
+    height: auto !important;
+    min-height: 40px;
+    box-sizing: border-box;
+    overflow: visible;
+}
+
+.top-bar .top-bar-content {
+    width: 100%;
+    min-width: 0;
+    display: grid !important;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 16px;
+}
+
+.top-bar .top-link {
+    min-width: 0;
+    white-space: nowrap;
+    line-height: 1.2;
+}
+
+.top-bar .top-link:nth-child(1) {
+    justify-self: start;
+}
+
+.top-bar .top-link:nth-child(2) {
+    justify-self: center;
+}
+
+.top-bar .top-link:nth-child(3) {
+    justify-self: end;
+}
+
+.top-bar .top-link i {
+    flex: 0 0 auto;
+}
+
+@media (max-width: 900px) {
+    .top-bar {
+        padding: 7px 0;
+    }
+
+    .top-bar .top-bar-content {
+        grid-template-columns: minmax(0, 1fr) minmax(0, auto);
+        gap: 8px !important;
+        padding: 0 10px !important;
+    }
+
+    .top-bar .desktop-cta {
+        display: none !important;
+    }
+
+    .top-bar .top-link:nth-child(1) {
+        justify-self: start;
+    }
+
+    .top-bar .top-link:nth-child(2) {
+        justify-self: end;
+    }
+
+    .top-bar .top-link {
+        gap: 5px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 360px) {
+    .top-bar .top-link {
+        font-size: 11px;
+    }
+}
+</style>
+
+<div class="top-bar retter-fixed-strip">
+  <script src="/themes/demo/assets/retter-winter-flight-v5.js" defer></script>
+<script src="/themes/demo/assets/retter-preisrechner-ru-v7.js?v=tg-20261213" defer></script>
+<style id="retter-compact-logo-style">
+@media (max-width:767px){
+header .logo[data-retter-compact-logo],header.retter-fixed-nav .logo[data-retter-compact-logo]{width:122px!important;flex-shrink:0}
+header .logo[data-retter-compact-logo] .slideBlock{margin-block-start:5px}
+header .logo[data-retter-compact-logo] .slideBlock img,header.retter-fixed-nav .logo[data-retter-compact-logo] .slideBlock img{width:106px!important;height:auto!important;max-width:100%;object-fit:contain!important}
+header .logo[data-retter-compact-logo] > div:first-child:not(.slideBlock){margin-left:64px!important;margin-top:8px!important}
+}
+</style>
+  
+
+    <div class="container top-bar-content fade-in-block">
+        <a href="mailto:info@berlin-retter.de" class="top-link">
+            <i class="fas fa-envelope"></i> info@berlin-retter.de
+        </a>
+
+        <a href="tel:+491755328410" class="top-link">
+            <i class="fas fa-phone-alt"></i> +49 175 5328 410
+        </a>
+
+        <a href="/ru/index.html#einsatzgebiete" class="top-link desktop-cta">
+            <i class="fa-solid fa-map"></i> Карта районов выезда
+        </a>
+    </div>
+</div>
+
+<!-- RETTER fixed mobile masthead; desktop layout is unchanged -->
+<div class="retter-mobile-topspace" aria-hidden="true"></div>
+<style>
+/* RETTER mobile masthead */
+.retter-mobile-topspace{display:none;}
+@media (max-width:900px){
+  :root{
+    --retter-strip:calc(40px + env(safe-area-inset-top,0px));
+    --retter-nav:66px;
+    --retter-masthead:calc(var(--retter-strip) + var(--retter-nav));
+    scroll-padding-top:calc(var(--retter-masthead) + 10px);
+  }
+  .retter-mobile-topspace{display:block;height:var(--retter-strip);}
+  .top-bar.retter-fixed-strip{
+    position:fixed;top:0;left:0;right:0;
+    height:var(--retter-strip)!important;min-height:0;
+    box-sizing:border-box;padding-top:calc(7px + env(safe-area-inset-top,0px));
+    display:flex;align-items:center;
+  }
+  header.glass.retter-fixed-nav{
+    position:fixed;top:var(--retter-strip);left:0;right:0;
+    height:var(--retter-nav);box-sizing:border-box;
+    background:rgba(16,23,34,.97)!important;
+    border-bottom:1px solid rgba(255,255,255,.12);
+    box-shadow:0 6px 18px rgba(0,0,0,.18);
+    transition:none;
+  }
+  /* Floating quick contacts must never sit over the open mobile menu. */
+  body:has(header.retter-fixed-nav :is(#mobile-menu,.mobile-menu).open) :is(.phone-fixed,.whatsapp-fixed){
+    visibility:hidden!important;
+    pointer-events:none!important;
+    transition:none!important;
+  }
+  header.retter-fixed-nav > .container{position:static;}
+  header.retter-fixed-nav #mobile-menu,
+  header.retter-fixed-nav .mobile-menu{
+    position:absolute;top:100%;left:0;right:0;width:100%;
+    box-sizing:border-box;margin:0;
+    max-height:calc(100vh - var(--retter-masthead));
+    max-height:calc(100dvh - var(--retter-masthead) - env(safe-area-inset-bottom,0px));
+    overflow-y:auto;overscroll-behavior:contain;
+  }
+}
+@media (max-width:900px) and (max-height:380px) and (orientation:landscape){
+  .phone-fixed,.whatsapp-fixed{width:56px;height:56px;bottom:calc(90px + env(safe-area-inset-bottom,0px));}
+  .phone-fixed{right:calc(79px + env(safe-area-inset-right,0px));}
+  .whatsapp-fixed{right:calc(15px + env(safe-area-inset-right,0px));}
+}
+</style>
+<header class="glass retter-fixed-nav" itemscope itemtype="https://schema.org/WPHeader">
+  
+
+  
+
+    <div class="container" style="display: flex; justify-content: space-between; align-items: center; width: 100%; height: 60px;">
+        <a href="/ru/index.html" class="logo" itemprop="url" data-retter-compact-logo>
+            <div style="position: absolute; margin-left: 79px; margin-top: 3px;">
+                <div class="slow-blink"></div>
+            </div>
+
+            <div class="slideBlock" style="position:relative;">
+                
+                <img
+                    src="/themes/demo/assets/images/home/retter-schluesseldienst-berlin-logo.png"
+                    width="130"
+                    height="62"
+                    itemprop="image"
+                    fetchpriority="high"
+                    alt="RETTER — служба вскрытия замков в Берлине"
+                    title="RETTER — служба вскрытия замков в Берлине, быстрый выезд"
+                    class="logomobi"
+                    style="margin-left:4px;"
+                >
+            </div>
+        </a>
+
+        <nav class="nav-links" itemscope itemtype="https://schema.org/SiteNavigationElement">
+            <a href="/ru/index.html#ueber-uns" itemprop="url">Обо мне</a>
+
+            <div class="nav-dropdown">
+                <button class="dropdown-trigger" aria-haspopup="true" aria-expanded="false" style="background: none; border: none; padding: 0; font: inherit; cursor: pointer; color: #fff">
+                    Услуги <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="dropdown-content">
+                    <a href="/ru/vskrytie-dverey/index.html">Вскрытие дверей</a>
+                    <a href="/ru/vskrytie-avto/index.html">Вскрытие автомобилей</a>
+                    <a href="/ru/zamena-zamkov/index.html">Замена замков</a>
+                    <a href="/ru/remont-dverey/index.html">Ремонт дверей</a>
+                </div>
+            </div>
+
+            <div class="nav-dropdown" style="position: relative; display: inline-block;">
+                <button class="dropdown-trigger" aria-haspopup="true" aria-expanded="false" style="background: none; border: none; padding: 0; font: inherit; cursor: pointer; color: #fff;">
+                    Районы выезда <i class="fas fa-chevron-down"></i>
+                </button>
+
+                <div class="dropdown-content" style="min-width: 250px; max-height: 200px; overflow-y: auto; z-index: 1000; padding: 5px 5px;">
+
+                    <a href="/ru/rayony/berlin-zehlendorf/index.html" style="display:block; color:white; padding:10px; text-decoration:none;">Целендорф (14163, 14165, 14167, 14169)</a>
+                    <a href="/ru/rayony/berlin-dahlem/index.html" style="display:block; color:white; padding:10px; text-decoration:none;">Далем (14195)</a>
+                    <a href="/ru/rayony/berlin-nikolassee/index.html" style="display:block; color:white; padding:10px; text-decoration:none;">Николасзее (14129)</a>
+                    <a href="/ru/rayony/berlin-wannsee/index.html" style="display:block; color:white; padding:10px; text-decoration:none;">Ваннзее (14109)</a>
+                    <a href="/ru/rayony/berlin-schlachtensee/index.html" style="display:block; color:white; padding:10px; text-decoration:none;">Шлахтензее (14129)</a>
+
+                    <div style="border-top: 1px solid #444; margin: 5px 0;"></div>
+
+                    <a href="/ru/rayony/berlin-lichterfelde/index.html" style="display:block; color:white; padding:10px; text-decoration:none;">Лихтерфельде (12203, 12205, 12207, 12209)</a>
+                    <a href="/ru/rayony/berlin-steglitz/index.html" style="display:block; color:white; padding:10px; text-decoration:none;">Штеглиц (12157, 12161, 12163, 12165, 12167, 12169)</a>
+                    <a href="/ru/rayony/berlin-grunewald/index.html" style="display:block; color:white; padding:10px; text-decoration:none;">Груневальд (14193)</a>
+
+                    <a href="/ru/rayony/schluesseldienst-wilmersdorf/index.html" style="display:block; color:white; padding:10px; text-decoration:none;">Вильмерсдорф (10707, 10713, 10715, 10717, 10719, 14197, 14199)</a>
+                    <a href="/ru/rayony/schluesseldienst-berlin-charlottenburg/index.html" style="display:block; color:white; padding:10px; text-decoration:none;">Шарлоттенбург (10585, 10587, 10589, 10623, 10625, 10627, 10629, 14050, 14052, 14053, 14055, 14057, 14059)</a>
+                    <a href="/ru/rayony/berlin-tempelhof-schoeneberg/index.html" style="display:block; color:white; padding:10px; text-decoration:none;">Темпельхоф и Шёнеберг (12099, 12101, 12103, 12105, 12107, 12109 / 10777–10829)</a>
+
+                    <div style="border-top: 1px solid #444; margin: 5px 0;"></div>
+
+                    <a href="/ru/rayony/berlin-teltow/index.html" style="display:block; color:white; padding:10px; text-decoration:none;">Тельтов (14513)</a>
+                    <a href="/ru/rayony/berlin-kleinmachnow/index.html" style="display:block; color:white; padding:10px; text-decoration:none;">Кляйнмахнов (14532)</a>
+                    <a href="/ru/rayony/schluesseldienst-stahnsdorf/index.html" style="display:block; color:white; padding:10px; text-decoration:none;">Штансдорф (14532)</a>
+
+                    <div style="border-top: 1px solid #444; margin: 5px 0;"></div>
+
+                    <a href="/ru/rayony/schluesseldienst-berlin-spandau/index.html" style="display:block; color:white; padding:10px; text-decoration:none;">Шпандау</a>
+                </div>
+            </div>
+
+            <a href="/ru/index.html#kontakty" itemprop="url">Контакты</a>
+        </nav>
+
+        <div class="flex gap-4 hero-actions desktop-cta" style="flex-wrap: wrap; align-items: center;">
+            <div class="lang-switcher desktop-lang-switcher">
+                <a href="/berlin-nikolassee/index.html" class="">DE</a>
+                <span class="lang-divider">|</span>
+                <a href="/ru/rayony/berlin-nikolassee/index.html" class="active-lang">RU</a>
+                 <span class="lang-divider" aria-hidden="true">|</span>
+                 <a href="/en/areas/berlin-nikolassee/index.html" lang="en" hreflang="en" aria-label="English">EN</a>
+            </div>
+
+            <a href="https://wa.me/491755328410" class="btn btn-primary-green" style="padding: 16px 36px; font-size: 1.1rem;">
+                <i class="fab fa-whatsapp" style="font-size:1.5rem; padding-right:10px"></i> WhatsApp
+            </a>
+        </div>
+
+        <div class="header-controls">
+            <button class="mobile-toggle" onclick="toggleMenu()" aria-label="Открыть меню">
+                <i class="fas fa-bars" style="font-size: 2rem"></i>
+            </button>
+        </div>
+
+        <div id="mobile-menu" itemscope itemtype="https://schema.org/SiteNavigationElement">
+            <div class="mobile-lang-box">
+                <div class="lang-switcher">
+                    <a href="/berlin-nikolassee/index.html" class="">DE</a>
+                    <span class="lang-divider">|</span>
+                    <a href="/ru/rayony/berlin-nikolassee/index.html" class="active-lang">RU</a>
+                 <span class="lang-divider" aria-hidden="true">|</span>
+                 <a href="/en/areas/berlin-nikolassee/index.html" lang="en" hreflang="en" aria-label="English">EN</a>
+                </div>
+            </div>
+
+            <a href="/ru/index.html#ueber-uns" itemprop="url" onclick="toggleMenu()"><i class="fas fa-solid fa-user"></i> Обо мне</a>
+
+            <div class="mobile-dropdown">
+                <button type="button"
+                        class="mobile-dropdown-trigger"
+                        onclick="toggleSubMenu(event, 'mobile-services-list')"
+                        style="background: none; border: none; font: inherit; cursor: pointer; align-items: baseline; width: 100%; text-align: left; display: flex; padding: 15px 0; font-weight: 600; color: var(--white); border-bottom: 1px solid #565656; gap: 6px;">
+                    <i class="fas fa-solid fa-key"></i> Услуги
+                    <i class="fas fa-chevron-down" style="margin-left: 10px; transition: 0.3s;"></i>
+                </button>
+                <div id="mobile-services-list" class="mobile-dropdown-content" style="display: none; padding-left: 20px;">
+                    <a href="/ru/vskrytie-dverey/index.html" itemprop="url" onclick="toggleMenu()"><i class="fas fa-regular fa-door-closed"></i> Вскрытие дверей</a>
+                    <a href="/ru/vskrytie-avto/index.html" itemprop="url" onclick="toggleMenu()"><i class="fas fa-solid fa-car"></i> Вскрытие автомобилей</a>
+                    <a href="/ru/zamena-zamkov/index.html" itemprop="url" onclick="toggleMenu()"><i class="fas fa-regular fa-lock"></i> Замена замков</a>
+                    <a href="/ru/remont-dverey/index.html" itemprop="url" onclick="toggleMenu()"><i class="fas fa-solid fa-screwdriver-wrench"></i> Ремонт дверей</a>
+                </div>
+            </div>
+
+            <div class="mobile-dropdown">
+                <button type="button"
+                        class="mobile-dropdown-trigger"
+                        onclick="toggleSubMenu(event, 'mobile-locations-list')"
+                        style="background: none; border: none; font: inherit; cursor: pointer; align-items: baseline; width: 100%; text-align: left; display: flex; padding: 15px 0; font-weight: 600; color: var(--white); border-bottom: 1px solid #565656; gap: 6px;">
+                    <i class="fas fa-map-marker-alt"></i> Районы выезда
+                    <i class="fas fa-chevron-down" style="margin-left: 10px; transition: 0.3s;"></i>
+                </button>
+
+                <div id="mobile-locations-list" class="mobile-dropdown-content" style="display: none; padding-left: 20px; max-height: 150px; overflow-y: auto;">
+
+                    <a href="/ru/rayony/berlin-zehlendorf/index.html" onclick="toggleMenu()" style="display:block; padding:10px 0; color:#fff; text-decoration:none;">Целендорф (14163, 14165, 14167, 14169)</a>
+                    <a href="/ru/rayony/berlin-dahlem/index.html" onclick="toggleMenu()" style="display:block; padding:10px 0; color:#fff; text-decoration:none;">Далем (14195)</a>
+                    <a href="/ru/rayony/berlin-nikolassee/index.html" onclick="toggleMenu()" style="display:block; padding:10px 0; color:#fff; text-decoration:none;">Николасзее (14129)</a>
+                    <a href="/ru/rayony/berlin-wannsee/index.html" onclick="toggleMenu()" style="display:block; padding:10px 0; color:#fff; text-decoration:none;">Ваннзее (14109)</a>
+                    <a href="/ru/rayony/berlin-schlachtensee/index.html" onclick="toggleMenu()" style="display:block; padding:10px 0; color:#fff; text-decoration:none;">Шлахтензее (14129)</a>
+
+                    <div style="border-top: 1px solid #565656; margin: 5px 0;"></div>
+
+                    <a href="/ru/rayony/berlin-lichterfelde/index.html" onclick="toggleMenu()" style="display:block; padding:10px 0; color:#fff; text-decoration:none;">Лихтерфельде (12203, 12205, 12207, 12209)</a>
+                    <a href="/ru/rayony/berlin-steglitz/index.html" onclick="toggleMenu()" style="display:block; padding:10px 0; color:#fff; text-decoration:none;">Штеглиц (12157, 12161, 12163, 12165, 12167, 12169)</a>
+                    <a href="/ru/rayony/berlin-grunewald/index.html" onclick="toggleMenu()" style="display:block; padding:10px 0; color:#fff; text-decoration:none;">Груневальд (14193)</a>
+
+                    <a href="/ru/rayony/schluesseldienst-wilmersdorf/index.html" onclick="toggleMenu()" style="display:block; padding:10px 0; color:#fff; text-decoration:none;">Вильмерсдорф (10707, 10713, 10715, 10717, 10719, 14197, 14199)</a>
+                    <a href="/ru/rayony/schluesseldienst-berlin-charlottenburg/index.html" onclick="toggleMenu()" style="display:block; padding:10px 0; color:#fff; text-decoration:none;">Шарлоттенбург (10585, 10587, 10589, 10623, 10625, 10627, 10629, 14050, 14052, 14053, 14055, 14057, 14059)</a>
+                    <a href="/ru/rayony/berlin-tempelhof-schoeneberg/index.html" onclick="toggleMenu()" style="display:block; padding:10px 0; color:#fff; text-decoration:none;">Темпельхоф и Шёнеберг</a>
+
+                    <div style="border-top: 1px solid #565656; margin: 5px 0;"></div>
+
+                    <a href="/ru/rayony/berlin-teltow/index.html" onclick="toggleMenu()" style="display:block; padding:10px 0; color:#fff; text-decoration:none;">Тельтов (14513)</a>
+                    <a href="/ru/rayony/berlin-kleinmachnow/index.html" onclick="toggleMenu()" style="display:block; padding:10px 0; color:#fff; text-decoration:none;">Кляйнмахнов (14532)</a>
+                    <a href="/ru/rayony/schluesseldienst-stahnsdorf/index.html" onclick="toggleMenu()" style="display:block; padding:10px 0; color:#fff; text-decoration:none;">Штансдорф (14532)</a>
+
+                    <div style="border-top: 1px solid #565656; margin: 5px 0;"></div>
+
+                    <a href="/ru/rayony/schluesseldienst-berlin-spandau/index.html" onclick="toggleMenu()" style="display:block; padding:10px 0; color:#fff; text-decoration:none;">Шпандау</a>
+                </div>
+            </div>
+
+            <a href="/ru/index.html#kontakty" itemprop="url" onclick="toggleMenu()"><i class="fas fa-solid fa-at"></i> Контакты</a>
+
+            <div style="text-align: center; display: flex; position: relative; justify-content: center; width: 100%; align-items: center;">
+                <a href="https://wa.me/491755328410" class="btn btn-primary-green" style="width: 237px; height: 63px; border-radius: 36px; margin-top: 15px; text-align: center; color: white; display: flex; align-items: center; justify-content: center; font-size:1.1rem; text-decoration: none; background-color: #108251;">
+                    <i class="fab fa-whatsapp" style="margin-right: 5px; font-size: 2rem;"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+
+        <script>
+            function toggleSubMenu(event, listId) {
+                event.preventDefault();
+                const list = document.getElementById(listId);
+                const icon = event.currentTarget.querySelector(".fa-chevron-down");
+
+                if (list.style.display === "none" || list.style.display === "") {
+                    list.style.display = "block";
+                    icon.style.transform = "rotate(180deg)";
+                } else {
+                    list.style.display = "none";
+                    icon.style.transform = "rotate(0deg)";
+                }
+            }
+        </script>
+
+    </div>
+</header>
+
+<style id="retter-ru-text-layout">
+/* Reading layout shared by the Russian homepage and service pages. */
+html[lang="ru"] main > .seo-ratgeber-section > .container > div:first-of-type { text-align:start !important; }
+@media (max-width:768px) {
+  html[lang="ru"] main > section:not(.hero,.map-section,.cb-min__box) > :is(.container,.ld-faq-app-container) { box-sizing:border-box; min-inline-size:0; padding-inline:clamp(16px,5vw,24px); }
+  html[lang="ru"] main > section:not(.hero,.map-section,.cb-min__box) :is(h2,h3,h4,p,summary,ul:not(.breadcrumbs),ol) { text-align:start !important; overflow-wrap:anywhere; }
+  html[lang="ru"] main > section:not(.hero,.map-section,.cb-min__box) .section-subtitle { margin-inline:0; }
+  html[lang="ru"] main > section.hero :is(.hero-title,.hero-text-retter,.trust-right p) { text-align:start; }
+  html[lang="ru"] main > section.hero .hero-text-retter { box-sizing:border-box; inline-size:100%; max-inline-size:42ch; margin-inline:0; overflow-wrap:anywhere; }
+  html[lang="ru"] main > section :is(.retter-why__grid,.about-grid,[style*="minmax(300px"]) { grid-template-columns:minmax(0,1fr) !important; gap:clamp(16px,5vw,32px) !important; }
+  html[lang="ru"] main > .preiseliste .pricing-block { flex-basis:100% !important; min-inline-size:0; max-inline-size:100%; padding-inline:0; }
+  html[lang="ru"] main > .preiseliste :is(.usp-text,.service-col,.service-name > span,.pricing-table) { min-inline-size:0; max-inline-size:100%; overflow-wrap:anywhere; }
+  html[lang="ru"] main > .preiseliste .pricing-row { gap:8px; }
+  html[lang="ru"] main > .preiseliste .price-col { flex:none; margin-inline:0; }
+  html[lang="ru"] main > .preiseliste .price-col .service-price { display:inline-block; margin-inline:0; padding-inline:clamp(7px,2vw,12px); }
+  html[lang="ru"] main > .preiseliste .service-info-text { padding-inline-start:0; }
+  html[lang="ru"] main > .preiseliste .service-name .preiseicon { margin-inline-end:0; }
+  html[lang="ru"] main > .seo-ratgeber-section > .container > div:first-of-type { column-count:1 !important; }
+  html[lang="ru"] main > .seo-ratgeber-section > .container > div:first-of-type > p + p { margin-block-start:.8em; }
+  html[lang="ru"] main > .retter-services-bg .service-card { align-items:stretch; min-inline-size:0; padding:clamp(16px,5vw,28px); }
+  html[lang="ru"] main > .retter-services-bg .service-icon { inline-size:100%; block-size:auto; display:grid; grid-template-columns:30px minmax(0,1fr); align-items:start; column-gap:10px; }
+  html[lang="ru"] main > .retter-services-bg .service-icon > i { font-size:1.55rem !important; justify-self:center; line-height:1.25; }
+  html[lang="ru"] main > .retter-services-bg .service-icon > h3 { margin:0; min-inline-size:0; line-height:1.25; }
+  html[lang="ru"] main > .retter-services-bg .retter-service-link { align-self:flex-start; }
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https:\/\/berlin-retter.de\/ru\/rayony\/berlin-nikolassee#service",
+  "url": "https:\/\/berlin-retter.de\/ru\/rayony\/berlin-nikolassee",
+  "name": "\u0412\u0441\u043a\u0440\u044b\u0442\u0438\u0435 \u0437\u0430\u043c\u043a\u043e\u0432: \u041d\u0438\u043a\u043e\u043b\u0430\u0441\u0437\u0435 | RETTER",
+  "serviceType": "\u0410\u0432\u0430\u0440\u0438\u0439\u043d\u043e\u0435 \u0432\u0441\u043a\u0440\u044b\u0442\u0438\u0435 \u0434\u0432\u0435\u0440\u0435\u0439",
+  "provider": {
+    "@type": "Organization",
+    "@id": "https://berlin-retter.de/#locksmith",
+    "name": "RETTER Schlüsseldienst Berlin",
+    "url": "https://berlin-retter.de/",
+    "telephone": "+491755328410"
+  },
+  "areaServed": [{"@type":"Place","name":"Berlin-Nikolassee"}],
+  "mainEntityOfPage": "https:\/\/berlin-retter.de\/ru\/rayony\/berlin-nikolassee"
+}
+</script>
+<script data-retter-drafts>
+(function () {
+  function initRetterDrafts() {
+    if (!document.querySelector('#preisrechner .calc-form') || document.getElementById('retter-contact-drafts-v1')) return;
+    var s = document.createElement('script');
+    s.id = 'retter-contact-drafts-v1';
+    s.src='/themes/demo/assets/retter-contact-drafts-v3.js';
+    document.head.appendChild(s);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initRetterDrafts, { once: true });
+  else initRetterDrafts();
+})();
+</script><main class="retter-local-page"><section class="retter-local-hero"><picture class="retter-local-picture" aria-hidden="true"><source media="(max-width:768px)" srcset="/themes/demo/assets/images/nikolassee/schluesseldienst-berlin-nikolassee-mobi.webp"><img src="/themes/demo/assets/images/nikolassee/schluesseldienst-berlin-nikolassee.webp" alt="" fetchpriority="high" decoding="async"></picture><div class="retter-local-wrap"><div class="retter-local-top"><p class="retter-local-status">Круглосуточный выезд · Приеду лично</p><nav class="retter-local-languages" aria-label="Язык"><a href="/berlin-nikolassee/index.html" hreflang="de" lang="de">DE</a><span aria-current="page">RU</span><a href="/en/areas/berlin-nikolassee/index.html" hreflang="en" lang="en">EN</a></nav></div><h1>Вскрытие замков: Николасзе</h1><div class="retter-local-prices"><div class="retter-local-price"><span>Дверь захлопнулась</span><strong>85 €</strong><small>с выездом</small></div><div class="retter-local-price"><span>Заперта на ключ</span><strong>от 95 €</strong><small>за открытие, выезд отдельно от 35 €</small></div></div><p class="retter-local-hours">Стандартная дверь, пн–сб, 08:00–20:00, кроме праздников.</p><div class="retter-local-actions"><a href="tel:+491755328410">Позвонить</a><a href="#local-prices">Рассчитать цену</a></div></div></section>
+<div class="retter-local-calc" id="local-prices"><div id="retter-calculator-mount" data-area="nikolassee"></div><noscript><p class="retter-local-wrap"><a href="tel:+491755328410">Уточнить стоимость по телефону</a></p></noscript></div>
+<script src="/themes/demo/assets/retter-preisrechner-ru-v5.js?v=tg-20261213" defer></script>
+<section id="local-help"><div class="retter-local-wrap"><h2>Что сказать при звонке</h2><p>Назовите адрес и скажите, дверь просто захлопнулась или заперта на ключ. Если ключ остался изнутри, предупредите об этом. Я уточню время приезда и общую цену до выезда.</p><p><strong>Ориентиры в районе:</strong> S-Bahnhof Nikolassee · Rehwiese</p><p><a href="/ru/vskrytie-dverey/index.html">Вскрытие дверей</a> · <a href="/ru/rayony/index.html">Другие районы</a></p></div></section></main>
+<footer class="retter-local-footer"><div class="retter-local-wrap"><strong>RETTER Schlüsseldienst Berlin</strong><p>Оплата на месте наличными или картой.</p><div class="footlinks"><a href="/ru/index.html">Главная</a><a href="tel:+491755328410">+49 175 5328 410</a><a href="/impressum/index.html">Impressum</a><a href="/datenschutz/index.html">Конфиденциальность</a></div></div></footer>
+<script src="/themes/demo/assets/js/header-menu.js" defer></script></body></html>

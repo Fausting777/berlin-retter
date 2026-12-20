@@ -1,0 +1,17 @@
+# Commit only the audited public frontend, notes and tests.
+*
+!.gitignore
+!README.md
+!site/
+!site/**
+!tests/
+!tests/**
+!docs/
+!docs/**
+**/.*
+**/*.php
+**/*.sql
+**/*.zip
+**/*.pem
+**/*.key
+!.gitignore

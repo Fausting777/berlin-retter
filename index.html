@@ -4132,7 +4132,7 @@ color:#d40000;
   #reviewsDots .reviews-dot:focus-visible{outline:2px solid #b71928;outline-offset:1px;}
 </style>
 <link rel="stylesheet" href="/berlin-retter/themes/demo/assets/retter-unslop.css">
-<link rel="stylesheet" href="./coverage-map/coverage-map.css">
+<link rel="stylesheet" href="./coverage-map/coverage-map.css?v=auto">
 </head>
 <body><div style="padding:3px 12px;text-align:center;background:#111;color:#ddd;font:12px/1.35 system-ui">RETTER · Vorschau / Preview</div>
 
@@ -5565,11 +5565,7 @@ Mein Einsatzgebiet: <span class="text-primary">Berlin Südwest</span> und Umland
                 </p>
                 <figure class="zoneimg zonemap-wrap" id="retter-coverage-map">
   <div class="zonemap-frame">
-    <div class="zonemap-skel"><div class="zonemap-load">
-      <img class="zonemap-preview" src="./coverage-map/einsatzgebiet.webp" alt="RETTER-Einsatzgebiet in Berlin und Umgebung" loading="lazy" decoding="async">
-      <small class="zonemap-preview-credit">Kartengrundlage der Vorschau: <a href="https://gdi.berlin.de/">Geoportal Berlin</a></small>
-      <p>Beim Laden der interaktiven Karte wird Ihre IP-Adresse an OpenStreetMap übermittelt.</p><button type="button" class="btn" aria-controls="einsatz-map" hidden>Interaktive Karte laden</button>
-    </div><span class="zonemap-status" role="status" hidden>Karte wird geladen…</span></div>
+    <div class="zonemap-skel"><span class="zonemap-status" role="status">Karte wird geladen…</span></div>
     <div class="zonemap" id="einsatz-map" role="region" aria-label="RETTER-Einsatzgebiet in Berlin und Umgebung"></div>
     <div class="zonemap-actions" hidden>
       <button type="button" class="zonemap-reset" aria-controls="einsatz-map">Übersicht</button>
@@ -5578,8 +5574,10 @@ Mein Einsatzgebiet: <span class="text-primary">Berlin Südwest</span> und Umland
   </div>
   <script type="application/json" id="einsatz-map-data">{"lat":52.4355,"lon":13.259,"places":[{"name":"Zehlendorf","lat":52.4355,"lon":13.259,"slug":"berlin-zehlendorf","url":"berlin-zehlendorf/index.html","zone":true},{"name":"Dahlem","lat":52.457,"lon":13.29,"slug":"berlin-dahlem","url":"berlin-dahlem/index.html","zone":true},{"name":"Nikolassee","lat":52.4313,"lon":13.2007,"slug":"berlin-nikolassee","url":"berlin-nikolassee/index.html","zone":true},{"name":"Wannsee","lat":52.4218,"lon":13.1511,"slug":"berlin-wannsee","url":"berlin-wannsee/index.html","zone":true},{"name":"Schlachtensee","lat":52.443,"lon":13.2114,"slug":"berlin-schlachtensee","url":"berlin-schlachtensee/index.html","zone":true},{"name":"Lichterfelde","lat":52.4299,"lon":13.3185,"slug":"berlin-lichterfelde","url":"berlin-lichterfelde/index.html","zone":true},{"name":"Steglitz","lat":52.456,"lon":13.3224,"slug":"berlin-steglitz","url":"berlin-steglitz/index.html","zone":true},{"name":"Grunewald","lat":52.4912,"lon":13.265,"slug":"berlin-grunewald","url":"berlin-grunewald/index.html","zone":true},{"name":"Teltow","lat":52.4024,"lon":13.2679,"slug":"berlin-teltow","url":"berlin-teltow/index.html","zone":false},{"name":"Kleinmachnow","lat":52.4076,"lon":13.2232,"slug":"berlin-kleinmachnow","url":"berlin-kleinmachnow/index.html","zone":false},{"name":"Stahnsdorf","lat":52.39,"lon":13.213,"slug":"schluesseldienst-stahnsdorf","url":"schluesseldienst-stahnsdorf/index.html","zone":false},{"name":"Wilmersdorf","lat":52.4871,"lon":13.3195,"slug":"schluesseldienst-wilmersdorf","url":"schluesseldienst-wilmersdorf/index.html","zone":false},{"name":"Charlottenburg","lat":52.5162,"lon":13.3041,"slug":"schluesseldienst-berlin-charlottenburg","url":"schluesseldienst-berlin-charlottenburg/index.html","zone":false},{"name":"Tempelhof / Schöneberg","lat":52.4735,"lon":13.365,"slug":"berlin-tempelhof-schoeneberg","url":"berlin-tempelhof-schoeneberg/index.html","zone":false}]}</script>
   <figcaption class="zonemap-cap" hidden><span class="zonemap-leg"><i class="zonemap-dot zone"></i>Nahzone</span><span class="zonemap-leg"><i class="zonemap-dot"></i>Einsatzort</span></figcaption>
+  <p class="zonemap-provider">Kartendaten: OpenStreetMap. Beim Laden der Karte wird Ihre IP-Adresse an OpenStreetMap übermittelt.</p>
 </figure>
-<script defer src="./coverage-map/coverage-map.js"></script>
+<noscript><p>Die Karte benötigt JavaScript. <a href="#einsatzgebiete">Orte im Einsatzgebiet</a></p></noscript>
+<script defer src="./coverage-map/coverage-map.js?v=auto"></script>
             </div>
 
 

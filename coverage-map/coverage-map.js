@@ -9,8 +9,6 @@
 
   var frame = el.parentElement;
   var skel = frame.querySelector('.zonemap-skel');
-  var loadPanel = frame.querySelector('.zonemap-load');
-  var loadButton = loadPanel.querySelector('button');
   var status = frame.querySelector('.zonemap-status');
   var controls = frame.querySelector('.zonemap-actions');
   var gesture = controls.querySelector('.zonemap-gesture');
@@ -162,14 +160,15 @@
     document.head.appendChild(js);
   }
 
-  loadButton.hidden = false;
-  var started = false;
-  function start() {
-    if (started) return;
-    started = true;
-    status.hidden = false;
-    loadButton.disabled = true;
+  // Load just in time, not during the initial page render.
+  if ('IntersectionObserver' in window) {
+    var nearMap = new IntersectionObserver(function (entries, observer) {
+      if (!entries.some(function (entry) { return entry.isIntersecting; })) return;
+      observer.disconnect();
+      loadLeaflet();
+    }, { rootMargin: '320px 0px' });
+    nearMap.observe(frame);
+  } else {
     loadLeaflet();
   }
-  loadButton.addEventListener('click', start, { once: true });
 })();

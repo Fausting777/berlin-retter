@@ -1,0 +1,463 @@
+<!doctype html><html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta http-equiv="Content-Security-Policy" content="form-action &apos;none&apos;; connect-src &apos;self&apos;"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RETTER service areas</title><meta name="description" content="Find your RETTER locksmith service area in Berlin, Teltow, Kleinmachnow or Stahnsdorf. Choose your area to check local rates and get a price estimate.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="RETTER Berlin">
+<meta property="og:url" content="https://berlin-retter.de/en/areas">
+<meta property="og:title" content="RETTER service areas">
+<meta property="og:description" content="Find your RETTER locksmith service area in Berlin, Teltow, Kleinmachnow or Stahnsdorf. Choose your area to check local rates and get a price estimate.">
+<meta property="og:image" content="https://berlin-retter.de/storage/app/media/retter-link-preview-berlin-v1.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="RETTER Berlin locksmith logo">
+<link rel="canonical" href="https://berlin-retter.de/en/areas"><link rel="alternate" hreflang="ru" href="https://berlin-retter.de/ru/rayony"><link rel="alternate" hreflang="en" href="https://berlin-retter.de/en/areas"><link rel="stylesheet" href="/berlin-retter/themes/demo/assets/retter-district-locale-v1.css"><link rel="stylesheet" href="/berlin-retter/themes/demo/assets/retter-district-compact-v1.css"></head><body class="retter-local-multilingual"><div style="padding:3px 12px;text-align:center;background:#111;color:#ddd;font:12px/1.35 system-ui">RETTER · Vorschau / Preview</div><style id="retter-calculator-reserve">
+@media (scripting: enabled) { #retter-calculator-mount:empty { min-block-size: 760px; } }
+@media (scripting: enabled) and (max-width: 900px) { #retter-calculator-mount:empty { min-block-size: 1000px; } }
+</style>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { 
+        threshold: 0.1 
+    });
+
+    const secondarySections = document.querySelectorAll("section.hero ~ section");
+    secondarySections.forEach(section => observer.observe(section));
+});
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const modal = {
+        overlay: document.getElementById("modal-overlay"),
+        text: document.getElementById("modal-text"),
+        close: document.querySelector(".modal-close")
+    };
+
+    if (!modal.overlay || !modal.text) return;
+
+    const closeModal = () => {
+        modal.overlay.classList.remove("active");
+        document.body.classList.remove("buttons-hidden");
+    };
+
+    document.body.addEventListener("click", (e) => {
+        const target = e.target.closest(".dotted-underline, .city-fly");
+
+        if (!target || modal.overlay.contains(target)) return;
+
+        if (target.classList.contains("dotted-underline")) {
+            const term = target.innerHTML.trim();
+            const info = window.modalExplanations?.[term] || "Keine Info verfügbar.";
+            modal.text.innerHTML = info;
+        }
+
+        modal.overlay.classList.add("active");
+        document.body.classList.add("buttons-hidden");
+    });
+
+    modal.overlay.addEventListener("click", (e) => {
+        e.stopPropagation();
+        if (e.target === modal.overlay) closeModal();
+    });
+
+    modal.text.addEventListener("click", (e) => e.stopPropagation());
+
+    modal.close?.addEventListener("click", (e) => {
+        e.stopPropagation();
+        closeModal();
+    });
+
+    window.addEventListener("scroll", () => {
+        if (modal.overlay.classList.contains("active")) closeModal();
+    }, { passive: true });
+});
+</script>
+
+<style>
+.nav-dropdown:hover .dropdown-content { 
+    display: block !important; 
+}
+
+.dropdown-content::-webkit-scrollbar {
+    width: 6px; 
+}
+
+.dropdown-content::-webkit-scrollbar-thumb {
+    background-color: #e31e24; 
+    border-radius: 10px;
+}
+
+.dropdown-content::-webkit-scrollbar-track {
+    background: transparent; 
+}
+
+.slow-blink {
+    width: 10px;
+    height: 10px;
+    background-color: #2ecc71;
+    border-radius: 50%;
+    animation: slowBlink 3s infinite ease-in-out;
+}
+
+@keyframes slowBlink {
+    0% { opacity: 1; }
+    50% { opacity: 0.3; }
+    100% { opacity: 1; }
+}
+
+.lang-switcher {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: 18px;
+}
+
+.lang-switcher a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.95rem;
+    opacity: 0.85;
+    transition: 0.2s ease;
+}
+
+.lang-switcher a:hover {
+    opacity: 1;
+    color: #fff;
+    text-decoration: underline;
+}
+
+.lang-switcher .active-lang {
+    opacity: 1;
+    text-decoration: underline;
+}
+
+.lang-divider {
+    color: rgba(255,255,255,0.55);
+}
+
+.mobile-lang-box {
+    display: none;
+    padding: 15px 0;
+    border-bottom: 1px solid #565656;
+}
+
+.mobile-lang-box .lang-switcher {
+    margin-left: 0;
+}
+
+@media (max-width: 900px) {
+    .desktop-lang-switcher {
+        display: none !important;
+    }
+
+    .mobile-lang-box {
+        display: block;
+    }
+}
+
+.top-bar {
+    display: flex;
+    align-items: center;
+    height: auto !important;
+    min-height: 40px;
+    box-sizing: border-box;
+    overflow: visible;
+}
+
+.top-bar .top-bar-content {
+    width: 100%;
+    min-width: 0;
+    display: grid !important;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 16px;
+}
+
+.top-bar .top-link {
+    min-width: 0;
+    white-space: nowrap;
+    line-height: 1.2;
+}
+
+.top-bar .top-link:nth-child(1) {
+    justify-self: start;
+}
+
+.top-bar .top-link:nth-child(2) {
+    justify-self: center;
+}
+
+.top-bar .top-link:nth-child(3) {
+    justify-self: end;
+}
+
+.top-bar .top-link i {
+    flex: 0 0 auto;
+}
+
+@media (max-width: 900px) {
+    .top-bar {
+        padding: 7px 0;
+    }
+
+    .top-bar .top-bar-content {
+        grid-template-columns: minmax(0, 1fr) minmax(0, auto);
+        gap: 8px !important;
+        padding: 0 10px !important;
+    }
+
+    .top-bar .desktop-cta {
+        display: none !important;
+    }
+
+    .top-bar .top-link:nth-child(1) {
+        justify-self: start;
+    }
+
+    .top-bar .top-link:nth-child(2) {
+        justify-self: end;
+    }
+
+    .top-bar .top-link {
+        gap: 5px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 360px) {
+    .top-bar .top-link {
+        font-size: 11px;
+    }
+}
+</style>
+
+<div class="top-bar retter-fixed-strip">
+  <script src="/berlin-retter/themes/demo/assets/retter-winter-flight-v5.js" defer></script>
+<style id="retter-compact-logo-style">
+@media (max-width:767px){
+header .logo[data-retter-compact-logo],header.retter-fixed-nav .logo[data-retter-compact-logo]{width:122px!important;flex-shrink:0}
+header .logo[data-retter-compact-logo] .slideBlock{margin-block-start:5px}
+header .logo[data-retter-compact-logo] .slideBlock img,header.retter-fixed-nav .logo[data-retter-compact-logo] .slideBlock img{width:106px!important;height:auto!important;max-width:100%;object-fit:contain!important}
+header .logo[data-retter-compact-logo] > div:first-child:not(.slideBlock){margin-left:64px!important;margin-top:8px!important}
+}
+</style>
+  
+
+    <div class="container top-bar-content fade-in-block">
+        <a href="mailto:info@berlin-retter.de" class="top-link">
+            <i class="fas fa-envelope"></i> info@berlin-retter.de
+        </a>
+
+        <a href="tel:+491755328410" class="top-link">
+            <i class="fas fa-phone-alt"></i> +49 175 5328 410
+        </a>
+
+        <a href="/berlin-retter/en/index.html#areas" class="top-link desktop-cta">
+            <i class="fa-solid fa-map"></i> Service area map
+        </a>
+    </div>
+</div>
+
+<!-- RETTER fixed mobile masthead; desktop layout is unchanged -->
+<div class="retter-mobile-topspace" aria-hidden="true"></div>
+<style>
+/* RETTER mobile masthead */
+.retter-mobile-topspace{display:none;}
+@media (max-width:900px){
+  :root{
+    --retter-strip:calc(40px + env(safe-area-inset-top,0px));
+    --retter-nav:66px;
+    --retter-masthead:calc(var(--retter-strip) + var(--retter-nav));
+    scroll-padding-top:calc(var(--retter-masthead) + 10px);
+  }
+  .retter-mobile-topspace{display:block;height:var(--retter-strip);}
+  .top-bar.retter-fixed-strip{
+    position:fixed;top:0;left:0;right:0;
+    height:var(--retter-strip)!important;min-height:0;
+    box-sizing:border-box;padding-top:calc(7px + env(safe-area-inset-top,0px));
+    display:flex;align-items:center;
+  }
+  header.glass.retter-fixed-nav{
+    position:fixed;top:var(--retter-strip);left:0;right:0;
+    height:var(--retter-nav);box-sizing:border-box;
+    background:rgba(16,23,34,.97)!important;
+    border-bottom:1px solid rgba(255,255,255,.12);
+    box-shadow:0 6px 18px rgba(0,0,0,.18);
+    transition:none;
+  }
+  /* Floating quick contacts must never sit over the open mobile menu. */
+  body:has(header.retter-fixed-nav :is(#mobile-menu,.mobile-menu).open) :is(.phone-fixed,.whatsapp-fixed){
+    visibility:hidden!important;
+    pointer-events:none!important;
+    transition:none!important;
+  }
+  header.retter-fixed-nav > .container{position:static;}
+  header.retter-fixed-nav #mobile-menu,
+  header.retter-fixed-nav .mobile-menu{
+    position:absolute;top:100%;left:0;right:0;width:100%;
+    box-sizing:border-box;margin:0;
+    max-height:calc(100vh - var(--retter-masthead));
+    max-height:calc(100dvh - var(--retter-masthead) - env(safe-area-inset-bottom,0px));
+    overflow-y:auto;overscroll-behavior:contain;
+  }
+}
+@media (max-width:900px) and (max-height:380px) and (orientation:landscape){
+  .phone-fixed,.whatsapp-fixed{width:56px;height:56px;bottom:calc(90px + env(safe-area-inset-bottom,0px));}
+  .phone-fixed{right:calc(79px + env(safe-area-inset-right,0px));}
+  .whatsapp-fixed{right:calc(15px + env(safe-area-inset-right,0px));}
+}
+</style>
+<header class="glass retter-fixed-nav" itemscope itemtype="https://schema.org/WPHeader">
+  
+
+  
+
+    <div class="container" style="display: flex; justify-content: space-between; align-items: center; width: 100%; height: 60px;">
+        <a href="/berlin-retter/en/index.html" class="logo" itemprop="url" data-retter-compact-logo>
+            <div style="position: absolute; margin-left: 79px; margin-top: 3px;">
+                <div class="slow-blink"></div>
+            </div>
+
+            <div class="slideBlock" style="position:relative;">
+                
+                <img
+                    src="/berlin-retter/themes/demo/assets/images/home/retter-schluesseldienst-berlin-logo.png"
+                    width="130"
+                    height="62"
+                    itemprop="image"
+                    fetchpriority="high"
+                    alt="RETTER Schlüsseldienst Berlin"
+                    title="RETTER Schlüsseldienst Berlin – schnell vor Ort"
+                    class="logomobi"
+                    style="margin-left:4px;"
+                >
+            </div>
+        </a>
+
+        <nav class="nav-links" itemscope itemtype="https://schema.org/SiteNavigationElement">
+<a href="/berlin-retter/en/index.html#about" itemprop="url">About</a>
+<div class="nav-dropdown"><button type="button" class="dropdown-trigger" aria-haspopup="true" aria-expanded="false">Services <i class="fas fa-chevron-down" aria-hidden="true"></i></button><div class="dropdown-content"><a href="/berlin-retter/en/door-opening/index.html">Door opening</a><a href="/berlin-retter/en/car-unlocking/index.html">Car unlocking</a><a href="/berlin-retter/en/lock-replacement/index.html">Lock replacement</a><a href="/berlin-retter/en/door-repairs/index.html">Door repairs</a></div></div>
+<a href="/berlin-retter/en/areas/index.html" itemprop="url">Service area</a><a href="/berlin-retter/en/contact/index.html" itemprop="url">Contact</a>
+        </nav>
+
+        <div class="flex gap-4 hero-actions desktop-cta" style="flex-wrap: wrap; align-items: center;">
+            <div class="lang-switcher desktop-lang-switcher">
+                <a href="/berlin-retter/index.html" class="">DE</a>
+                <span class="lang-divider">|</span>
+                <a href="/berlin-retter/ru/rayony/index.html" class="">RU</a>
+                 <span class="lang-divider" aria-hidden="true">|</span>
+                 <a href="/berlin-retter/en/areas/index.html" lang="en" hreflang="en" aria-label="English" class="active-lang" aria-current="page">EN</a>
+            </div>
+
+            <a href="https://wa.me/491755328410" class="btn btn-primary-green" style="padding: 16px 36px; font-size: 1.1rem;">
+                <i class="fab fa-whatsapp" style="font-size:1.5rem; padding-right:10px"></i> WhatsApp
+            </a>
+        </div>
+
+        <div class="header-controls">
+            <button class="mobile-toggle" onclick="toggleMenu()" aria-label="Open menu">
+                <i class="fas fa-bars" style="font-size: 2rem"></i>
+            </button>
+        </div>
+
+        <div id="mobile-menu" itemscope itemtype="https://schema.org/SiteNavigationElement">
+            <div class="mobile-lang-box">
+                <div class="lang-switcher">
+                    <a href="/berlin-retter/index.html" class="">DE</a>
+                    <span class="lang-divider">|</span>
+                    <a href="/berlin-retter/ru/rayony/index.html" class="">RU</a>
+                 <span class="lang-divider" aria-hidden="true">|</span>
+                 <a href="/berlin-retter/en/areas/index.html" lang="en" hreflang="en" aria-label="English" class="active-lang" aria-current="page">EN</a>
+                </div>
+            </div>
+
+            <a href="/berlin-retter/en/index.html#about" onclick="toggleMenu()"><i class="fas fa-user" aria-hidden="true"></i> About</a>
+<div class="mobile-dropdown"><button type="button" class="mobile-dropdown-trigger" onclick="toggleSubMenu(event, 'mobile-services-list')" aria-controls="mobile-services-list"><i class="fas fa-key" aria-hidden="true"></i> Services <i class="fas fa-chevron-down" aria-hidden="true"></i></button><div id="mobile-services-list" class="mobile-dropdown-content" style="display:none;padding-left:20px;"><a href="/berlin-retter/en/door-opening/index.html">Door opening</a><a href="/berlin-retter/en/car-unlocking/index.html">Car unlocking</a><a href="/berlin-retter/en/lock-replacement/index.html">Lock replacement</a><a href="/berlin-retter/en/door-repairs/index.html">Door repairs</a></div></div>
+<a href="/berlin-retter/en/areas/index.html" onclick="toggleMenu()"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Service area</a><a href="/berlin-retter/en/contact/index.html"><i class="fas fa-at" aria-hidden="true"></i> Contact</a>
+<div style="text-align: center; display: flex; position: relative; justify-content: center; width: 100%; align-items: center;">
+                <a href="https://wa.me/491755328410" class="btn btn-primary-green" style="width: 237px; height: 63px; border-radius: 36px; margin-top: 15px; text-align: center; color: white; display: flex; align-items: center; justify-content: center; font-size:1.1rem; text-decoration: none; background-color: #108251;">
+                    <i class="fab fa-whatsapp" style="margin-right: 5px; font-size: 2rem;"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+
+        <script>
+            function toggleSubMenu(event, listId) {
+                event.preventDefault();
+                const list = document.getElementById(listId);
+                const icon = event.currentTarget.querySelector(".fa-chevron-down");
+
+                if (list.style.display === "none" || list.style.display === "") {
+                    list.style.display = "block";
+                    icon.style.transform = "rotate(180deg)";
+                } else {
+                    list.style.display = "none";
+                    icon.style.transform = "rotate(0deg)";
+                }
+            }
+        </script>
+
+    </div>
+</header>
+<style id="retter-shared-header-en">
+@font-face{font-family:Inter;src:url('/berlin-retter/themes/demo/assets/fonts/fontawesome/googlefonts/Inter-500.woff2') format('woff2');font-style:normal;font-weight:500;font-display:swap}
+@font-face{font-family:Poppins;src:url('/berlin-retter/themes/demo/assets/fonts/fontawesome/googlefonts/Poppins-800.woff2') format('woff2');font-style:normal;font-weight:800;font-display:swap}
+@font-face{font-family:RetterSolid;src:url('/berlin-retter/themes/demo/assets/fonts/fontawesome/fontawesome-free-7.1.0-web/webfonts/fa-solid-900.woff2') format('woff2');font-style:normal;font-weight:900;font-display:block}
+@font-face{font-family:RetterBrands;src:url('/berlin-retter/themes/demo/assets/fonts/fontawesome/fontawesome-free-7.1.0-web/webfonts/fa-brands-400.woff2') format('woff2');font-style:normal;font-weight:400;font-display:block}
+.top-bar.retter-fixed-strip{background:#000;color:#fff;padding-inline:0}.top-bar .top-link{display:inline-flex;align-items:center;gap:8px;color:#fff;text-decoration:none}
+.top-bar.retter-fixed-strip>.container,header.retter-fixed-nav>.container{width:100%;max-width:1200px;padding-inline:20px;margin-inline:auto}
+header.glass.retter-fixed-nav{position:relative;display:flex;align-items:center;min-height:66px;height:85px;background:#101722;color:#fff;z-index:1000;border-bottom:1px solid #ffffff1f}
+header.retter-fixed-nav .logo{display:block;width:160px;height:60px;flex-shrink:0;overflow:hidden}header.retter-fixed-nav .logo img{display:inline;width:130px;height:62px;max-width:none;object-fit:fill}header.retter-fixed-nav .slideBlock{display:block}
+header.retter-fixed-nav .nav-links{display:flex;gap:32px;align-items:center;white-space:nowrap}header.retter-fixed-nav .nav-links a{color:#e0e0e0;text-decoration:none;font-weight:500}header.retter-fixed-nav .nav-links a:hover{color:#ff3737}
+header.retter-fixed-nav .nav-dropdown{position:relative}header.retter-fixed-nav .dropdown-trigger{background:none;border:0;padding:0;color:#fff;font:inherit;cursor:pointer}header.retter-fixed-nav .dropdown-content{display:none;position:absolute;top:100%;left:0;min-width:190px;background:#13171d;padding:8px;box-shadow:0 10px 24px #0005;border-radius:8px}header.retter-fixed-nav .dropdown-content a{display:block;padding:8px 10px}header.retter-fixed-nav .nav-dropdown:hover .dropdown-content,header.retter-fixed-nav .dropdown-trigger[aria-expanded=true]+.dropdown-content,header.retter-fixed-nav .dropdown-content:focus-within{display:block}
+header.retter-fixed-nav .hero-actions{display:flex;gap:14px;align-items:center}header.retter-fixed-nav .lang-switcher{margin-inline-start:0;white-space:nowrap}header.retter-fixed-nav .btn-primary-green{border-radius:36px;background:#108251;color:#fff}
+header.retter-fixed-nav .mobile-toggle{display:none;border:0;background:none;color:#fff;padding:6px;min-width:44px;min-height:44px;cursor:pointer}header.retter-fixed-nav #mobile-menu{display:none;background:#13171d;color:#fff;box-shadow:0 10px 24px #0005;padding:20px 24px}header.retter-fixed-nav #mobile-menu.open{display:block}header.retter-fixed-nav #mobile-menu a{color:#fff;text-decoration:none}header.retter-fixed-nav #mobile-menu>a,header.retter-fixed-nav .mobile-dropdown-content>a,header.retter-fixed-nav .mobile-dropdown-trigger{display:flex;gap:8px;align-items:center;padding:13px 0;border:0;border-bottom:1px solid #565656;color:#fff;font:inherit;font-weight:600;background:none;width:100%;text-align:left}
+header.retter-fixed-nav .fas,.top-bar .fas,.top-bar .fa-solid{font:900 1em RetterSolid;display:inline-block}header.retter-fixed-nav .fab{font:400 1em RetterBrands;display:inline-block}header.retter-fixed-nav .fa-bars:before{content:'\f0c9'}header.retter-fixed-nav .fa-whatsapp:before{content:'\f232'}header.retter-fixed-nav .fa-chevron-down:before{content:'\f078'}header.retter-fixed-nav .fa-user:before{content:'\f007'}header.retter-fixed-nav .fa-key:before{content:'\f084'}header.retter-fixed-nav .fa-map-marker-alt:before,.top-bar .fa-location-dot:before{content:'\f3c5'}header.retter-fixed-nav .fa-at:before{content:'\f1fa'}.top-bar .fa-envelope:before{content:'\f0e0'}.top-bar .fa-phone-alt:before{content:'\f879'}
+@media (max-width:768px){header.retter-fixed-nav .logo{margin-inline-start:5px}}
+@media (max-width:900px){html[lang="en"] .retter-mobile-topspace{height:var(--retter-masthead)}header.glass.retter-fixed-nav{position:fixed;top:var(--retter-strip);height:var(--retter-nav)}header.retter-fixed-nav .nav-links,header.retter-fixed-nav .desktop-cta{display:none!important}header.retter-fixed-nav .mobile-toggle{display:inline-grid;place-items:center}header.retter-fixed-nav #mobile-menu{width:100%;left:0;right:0;top:100%;max-height:calc(100dvh - var(--retter-masthead));overflow:auto}header.retter-fixed-nav #mobile-menu .lang-switcher a{display:inline-grid;place-items:center;min-width:42px;min-height:44px}}
+</style>
+<script>
+function toggleMenu(){const menu=document.getElementById('mobile-menu');const toggle=document.querySelector('header.retter-fixed-nav .mobile-toggle');if(!menu||!toggle)return;const open=menu.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Close menu':'Open menu');}
+document.addEventListener('DOMContentLoaded',()=>{const t=document.querySelector('header.retter-fixed-nav .mobile-toggle');if(t){t.setAttribute('aria-controls','mobile-menu');t.setAttribute('aria-expanded','false');}const b=document.querySelector('header.retter-fixed-nav .dropdown-trigger');if(b)b.addEventListener('click',()=>b.setAttribute('aria-expanded',String(b.getAttribute('aria-expanded')!=='true')));document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(b)b.setAttribute('aria-expanded','false');if(document.getElementById('mobile-menu')?.classList.contains('open')){toggleMenu();t?.focus();}});});
+</script>
+<style>
+#retter-en-float[hidden],body:has(header.retter-fixed-nav :is(#mobile-menu,.mobile-menu).open) #retter-en-float,body:has(dialog[open]) #retter-en-float,body.buttons-hidden #retter-en-float{display:none!important}
+#retter-en-float{--float-size:54px;--float-edge:15px;--float-bottom:15px}
+#retter-en-float :is(a,button){position:fixed;z-index:9999;right:calc(var(--float-edge) + env(safe-area-inset-right,0px));width:var(--float-size);height:var(--float-size);box-sizing:border-box;display:grid;place-items:center;min-height:44px;padding:0;border:0;border-radius:50%;box-shadow:0 3px 12px #0f172a35;color:#fff;text-decoration:none;cursor:pointer;background:var(--float-color)}
+#retter-en-float .rtr-en-phone{--float-color:#b71928;bottom:calc(154px + env(safe-area-inset-bottom,0px))}
+#retter-en-float .rtr-en-wa{--float-color:#28914f;bottom:calc(88px + env(safe-area-inset-bottom,0px))}
+#retter-en-float .rtr-en-top{--float-color:#696969;bottom:calc(var(--float-bottom) + env(safe-area-inset-bottom,0px))}
+#retter-en-float :is(a,button):focus-visible{outline:2px solid #fff;outline-offset:2px;box-shadow:0 0 0 5px #17212b}
+#retter-en-float svg{width:24px;height:24px;pointer-events:none}
+@media(max-width:640px){ #retter-en-float{--float-size:50px;--float-edge:12px}#retter-en-float .rtr-en-phone{bottom:calc(146px + env(safe-area-inset-bottom,0px))}#retter-en-float .rtr-en-wa{bottom:calc(85px + env(safe-area-inset-bottom,0px))}}
+@media(max-width:900px) and (max-height:380px) and (orientation:landscape){ #retter-en-float{--float-size:50px;--float-edge:15px}#retter-en-float :is(.rtr-en-phone,.rtr-en-wa){bottom:calc(90px + env(safe-area-inset-bottom,0px))}#retter-en-float .rtr-en-phone{right:calc(75px + env(safe-area-inset-right,0px))}}
+</style>
+<div id="retter-en-float" aria-label="Quick actions" role="group" hidden>
+<a class="rtr-en-phone" href="tel:+491755328410" aria-label="Call RETTER"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 18 18 0 0 1-7.9-2.8 18 18 0 0 1-5.5-5.5 18 18 0 0 1-2.8-8A2 2 0 0 1 5.6 3h3a2 2 0 0 1 2 1.7l.5 2.8a2 2 0 0 1-.6 2.1l-1.1 1.1a14 14 0 0 0 5.5 5.5l1.1-1.1a2 2 0 0 1 2.1-.6l2.8.5a2 2 0 0 1 1.4 2.6z"/></svg></a>
+<a class="rtr-en-wa" href="https://wa.me/491755328410" aria-label="Message RETTER on WhatsApp" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 18.2 3.2 21l3.8-.9A9 9 0 1 0 5 18.2Z"/><path d="M8.2 8.3 9.5 7.7l1.2 2.5-.8.8c.7 1.4 1.8 2.4 3.2 3.1l.8-.8 2.5 1.2-.6 1.3c-.3.7-1.2.9-1.8.7-3.1-.9-5.5-3.3-6.4-6.4-.2-.6 0-1.5.6-1.8Z"/></svg></a>
+<button class="rtr-en-top" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg></button>
+</div>
+<script>
+(()=>{const panel=document.getElementById('retter-en-float');if(!panel)return;const sync=()=>{panel.hidden=window.scrollY<=300};window.addEventListener('scroll',sync,{passive:true});window.addEventListener('pageshow',sync);panel.querySelector('button').addEventListener('click',()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'}));sync()})();
+</script>
+<script data-retter-drafts>
+(function () {
+  function initRetterDrafts() {
+    if (!document.querySelector('#preisrechner .calc-form') || document.getElementById('retter-contact-drafts-v1')) return;
+    var s = document.createElement('script');
+    s.id = 'retter-contact-drafts-v1';
+    s.src='/berlin-retter/themes/demo/assets/retter-contact-drafts-v3.js';
+    document.head.appendChild(s);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initRetterDrafts, { once: true });
+  else initRetterDrafts();
+})();
+</script><main class="retter-local-page"><section id="local-index"><div class="retter-local-wrap"><h1>RETTER service areas</h1><p>Choose an area to check the local rates and calculate a price.</p><ul class="retter-local-area-links"><li><a href="/berlin-retter/en/areas/berlin-zehlendorf/index.html">Zehlendorf</a></li><li><a href="/berlin-retter/en/areas/berlin-dahlem/index.html">Dahlem</a></li><li><a href="/berlin-retter/en/areas/berlin-grunewald/index.html">Grunewald</a></li><li><a href="/berlin-retter/en/areas/berlin-kleinmachnow/index.html">Kleinmachnow</a></li><li><a href="/berlin-retter/en/areas/berlin-lichterfelde/index.html">Lichterfelde</a></li><li><a href="/berlin-retter/en/areas/berlin-nikolassee/index.html">Nikolassee</a></li><li><a href="/berlin-retter/en/areas/berlin-schlachtensee/index.html">Schlachtensee</a></li><li><a href="/berlin-retter/en/areas/berlin-steglitz/index.html">Steglitz</a></li><li><a href="/berlin-retter/en/areas/berlin-teltow/index.html">Teltow</a></li><li><a href="/berlin-retter/en/areas/berlin-wannsee/index.html">Wannsee</a></li><li><a href="/berlin-retter/en/areas/schluesseldienst-berlin-charlottenburg/index.html">Charlottenburg</a></li><li><a href="/berlin-retter/en/areas/schluesseldienst-berlin-spandau/index.html">Spandau</a></li><li><a href="/berlin-retter/en/areas/schluesseldienst-stahnsdorf/index.html">Stahnsdorf</a></li><li><a href="/berlin-retter/en/areas/berlin-tempelhof-schoeneberg/index.html">Tempelhof &amp; Schöneberg</a></li><li><a href="/berlin-retter/en/areas/schluesseldienst-wilmersdorf/index.html">Wilmersdorf</a></li></ul><p><a href="/berlin-retter/en/index.html">Home</a> · <a href="/berlin-retter/ru/rayony/index.html">Русская версия</a></p></div></section></main><script src="/berlin-retter/themes/demo/assets/js/header-menu.js" defer></script></body></html>

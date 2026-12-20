@@ -200,3 +200,363 @@ body[data-retter-template] {
 [data-retter-template="blog"] .thumb img { display:block; }
 [data-retter-template="directory"] #local-index .retter-local-area-links li {display:flex;}
 [data-retter-template="directory"] #local-index .retter-local-area-links li > a {width:100%;}
+
+/* RETTER — full Unslop / GitHub review. Clear hierarchy, real RETTER photos, flat functional surfaces. */
+body[data-retter-template] {
+  --field-ink:#161719; --field-night:#141416; --field-panel:#202023;
+  --field-red:#bf1f30; --field-light-red:#ff6a73; --field-paper:#f6f5f2;
+  --field-line:#ddd9d3; --field-muted:#555456; --field-rule:#4b484c;
+  --field-gap:clamp(34px,6vw,82px); --field-gutter:clamp(18px,4vw,48px);
+  --field-title:clamp(1.63rem,3.8vw,2.7rem); --field-radius:5px;
+  color:var(--field-ink);
+}
+[data-retter-template] :where(main,footer) :is(a,button,summary,input,select,textarea):focus-visible {
+  outline:2px solid #1661a6; outline-offset:3px;
+}
+[data-retter-template] :is(.retter-home-hero,.retter-local-hero,.retter-service-hero,.top,footer,.contact-container,.info-container) :is(a,button):focus-visible {
+  outline-color:#ffd46b;
+}
+[data-retter-template] .retter-fixed-nav.glass { background:#151518!important; box-shadow:none!important; border-bottom:1px solid #353439; }
+[data-retter-template] .retter-fixed-strip { background:#0d0e10!important; }
+[data-retter-template] .retter-fixed-nav .nav-dropdown .dropdown-content {
+  border-radius:0 0 var(--field-radius) var(--field-radius); box-shadow:0 8px 18px #0003;
+}
+[data-retter-template] header .nav-links a { text-underline-offset:.25em; }
+[data-retter-template] header .nav-links a:hover { text-decoration:underline; }
+[data-retter-template] :is(.retter-home-hero,.retter-local-hero,.retter-service-hero) { background:var(--field-night)!important; isolation:isolate; }
+[data-retter-template] :is(.retter-home-hero,.retter-local-hero,.retter-service-hero) h1 {
+  font-size:clamp(1.85rem,5.75vw,4.35rem)!important;
+  font-weight:760!important; line-height:1.04!important; letter-spacing:-.043em;
+  color:white!important; margin:0 0 12px!important; text-wrap:balance;
+}
+[data-retter-template] .retter-home-hero .retter-hero-question { color:var(--field-light-red); }
+[data-retter-template] :is(.retter-home-hero .retter-hero-notdienst,.retter-service-hero .retter-service-lead,.retter-local-hero .retter-local-hours) {
+  color:#e3e1e2!important; max-width:50ch; font-size:clamp(.97rem,1.4vw,1.14rem)!important;
+  line-height:1.45!important; font-weight:450!important; text-shadow:none!important;
+}
+[data-retter-template] .retter-home-hero .retter-hero-notdienst { margin:0 0 12px!important; }
+[data-retter-template] .retter-local-hero .retter-local-hours { margin-block:10px 12px!important; font-size:.94rem!important; }
+[data-retter-template] .retter-local-hero .retter-local-status { color:#eee!important; font-size:.85rem!important; }
+[data-retter-template] .retter-local-hero .retter-local-status::before { background:var(--field-light-red); }
+[data-retter-template] :is(.retter-hero-prices,.retter-service-prices,.retter-local-prices) {
+  width:100%!important; max-width:42rem!important; margin-block:12px 0!important; padding:0!important;
+  display:grid!important; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0!important;
+  overflow:visible!important; background:#1b1b1f!important; border:1px solid #625f62!important; border-radius:var(--field-radius)!important;
+  text-shadow:none!important; backdrop-filter:none!important;
+}
+[data-retter-template] :is(.retter-hero-prices,.retter-service-prices,.retter-local-prices)>div {
+  min-width:0!important; background:transparent!important; border:0!important;
+  border-radius:0!important; box-shadow:none!important; padding:10px 13px!important;
+}
+[data-retter-template] :is(.retter-hero-prices,.retter-service-prices,.retter-local-prices)>div+div { border-inline-start:1px solid #625f62!important; }
+[data-retter-template] :is(.retter-hero-price-row,.retter-service-price-row) {
+  display:flex!important; flex-wrap:wrap; justify-content:space-between; align-items:baseline;
+  gap:2px 8px!important; padding:0!important; border:0!important; white-space:normal;
+}
+[data-retter-template] :is(.retter-hero-price-row,.retter-service-price-row,.retter-local-price)>span:first-child {
+  color:#f0eeee!important; font-size:.89rem; font-weight:580;
+}
+[data-retter-template] :is(.retter-hero-price-row,.retter-service-price-row,.retter-local-price) strong {
+  color:#fff!important; letter-spacing:-.026em; font-size:clamp(1.14rem,2.25vw,1.61rem)!important; line-height:1.2;
+}
+[data-retter-template] :is(.retter-hero-price-note,.retter-service-price-note,.retter-local-price small) {
+  color:#d5d3d5!important; font-size:.84rem!important; line-height:1.4!important; opacity:1!important; margin-block:5px 0!important;
+}
+[data-retter-template] :is(.retter-hero-terms,.retter-hero-eta) { color:#e8e5e6!important; line-height:1.5; text-shadow:none!important; }
+[data-retter-template] :is(.retter-home-hero .retter-main-call,.retter-service-actions>a,.retter-local-actions>a) {
+  border-radius:var(--field-radius)!important; min-height:46px; text-decoration:none!important;
+  box-shadow:none!important; text-shadow:none!important; font-weight:700!important;
+}
+[data-retter-template] :is(.retter-home-hero .retter-main-call,.retter-service-actions>a[href^="tel:"],.retter-local-actions>a[href^="tel:"]) {
+  background:var(--field-red)!important; border:1px solid var(--field-red)!important; color:white!important;
+}
+[data-retter-template] :is(.retter-home-hero .retter-main-call,.retter-service-actions>a[href^="tel:"],.retter-local-actions>a[href^="tel:"]):hover {
+  background:#a51524!important;
+}
+[data-retter-template] :is(.retter-service-actions,.retter-local-actions)>a:not([href^="tel:"]) {
+  background:#1d1c20!important; color:#fff!important; border:1px solid #8a868a!important;
+}
+[data-retter-template] :is(.retter-service-actions,.retter-local-actions)>a:not([href^="tel:"]):hover { background:#343238!important; }
+[data-retter-template] .retter-home-hero .hero-stats { display:none!important; }
+[data-retter-template] .retter-home-hero .heartbeat-wrapper2 { margin-top:12px!important; }
+[data-retter-template] .retter-home-hero .hero-content { max-width:1260px; }
+@media (min-width:1100px) {
+  [data-retter-template] :is(.retter-home-hero.hero,.retter-service-page .retter-service-hero.hero,.retter-local-hero) {
+    display:block!important; min-height:0!important; height:auto!important; margin:0!important;
+    padding:clamp(40px,6vw,90px) 0!important; overflow:hidden;
+  }
+  [data-retter-template] :is(.retter-home-hero,.retter-service-hero,.retter-local-hero)>picture {
+    position:absolute!important; display:block!important; inset:0 0 0 57%!important; width:auto!important;
+    height:auto!important; max-height:none!important; border-inline-start:1px solid #4d494d;
+    opacity:1!important; z-index:0!important; filter:none!important;
+  }
+  [data-retter-template] :is(.retter-home-hero,.retter-service-hero,.retter-local-hero)>picture img {
+    opacity:1!important; filter:none!important; position:absolute!important; inset:0!important;
+    width:100%!important; height:100%!important; object-fit:cover!important; object-position:50% 32%!important;
+  }
+  [data-retter-template] .retter-home-hero>picture img { object-position:69% 37%!important; }
+  [data-retter-template] :is(.retter-home-hero.hero,.retter-service-page .retter-service-hero.hero,.retter-local-hero)::before {
+    background:none!important; box-shadow:none!important;
+  }
+  [data-retter-template] :is(.retter-home-hero.hero,.retter-service-page .retter-service-hero.hero,.retter-local-hero)::after { display:none!important; }
+  [data-retter-template] :is(.retter-home-hero .hero-content,.retter-service-hero .hero-content,.retter-local-hero .retter-local-wrap) {
+    width:min(51%,49rem)!important; max-width:none!important; position:relative!important; z-index:2;
+    margin-inline:clamp(36px,calc((100vw - 1200px) / 2),24vw) auto!important; padding-inline:0!important;
+    text-align:left!important; box-sizing:border-box;
+  }
+}
+@media (max-width:1099px) {
+  [data-retter-template] :is(.retter-home-hero,.retter-local-hero,.retter-service-hero)>picture img { opacity:.65!important; }
+  [data-retter-template] :is(.retter-home-hero.hero,.retter-service-page .retter-service-hero.hero,.retter-local-hero)::before {
+    background:linear-gradient(90deg,rgba(17,17,20,.96) 0%,rgba(17,17,20,.84) 66%,rgba(17,17,20,.42))!important;
+  }
+}
+@media(max-width:600px) {
+  [data-retter-template] :is(.retter-home-hero.hero,.retter-service-page .retter-service-hero.hero,.retter-local-hero) { padding-block:16px 21px!important; }
+  [data-retter-template] :is(.retter-hero-price-row,.retter-service-price-row) { display:grid!important; gap:3px!important; }
+  [data-retter-template] :is(.retter-hero-prices,.retter-service-prices,.retter-local-prices)>div { padding:9px 10px!important; }
+  [data-retter-template] .retter-local-hero .retter-local-wrap { padding-inline:18px!important; }
+}
+@media(max-width:342px) {
+  [data-retter-template] :is(.retter-hero-price-note,.retter-service-price-note,.retter-local-price small) { font-size:.8rem!important; }
+  [data-retter-template] .retter-local-hero .retter-local-top { flex-wrap:wrap; }
+}
+
+/* Repeated content gets a real section rhythm, not another decorative panel. */
+[data-retter-template] :is(.retter-home-hero,.retter-service-hero,.retter-local-hero) a { scroll-margin-top:115px; }
+[data-retter-template] :is(#kundenbewertungen,#oeffnungszeiten,#hours,#so-funktionierts,#how-it-works,#ueber-uns,#about,#leistungen-sicherheit,#services,#faq,#einsatzgebiete,#areas,.steps-container,#probleme,.feature-section,.retter-kosten,#local-help,section[id^="leistungen-berlin-"],section[id^="faq-berlin-"],section[id^="map-berlin-"],section#ablauf,.route-field-section) {
+  padding-block:var(--field-gap)!important; scroll-margin-top:112px;
+}
+[data-retter-template] :is(main > section,.retter-home-hero ~ section) :is(.section-title,h2.route-field-heading),
+[data-retter-template] :is(#local-help,#local-index,#einsatzgebiete,#areas,section[id^="leistungen-berlin-"],section[id^="faq-berlin-"],section[id^="map-berlin-"],section#ablauf) h2:first-of-type {
+  position:relative; font-size:var(--field-title)!important; font-weight:750!important; text-align:left!important;
+  line-height:1.13!important; letter-spacing:-.028em; text-transform:none!important;
+  padding:0 0 0 15px!important; margin:0 0 22px!important; border-inline-start:4px solid var(--field-red);
+  text-wrap:balance;
+}
+[data-retter-template] :is(.section-title,h2.route-field-heading) span.text-primary { color:inherit!important; }
+[data-retter-template] :is(main>.retter-field-light,#kundenbewertungen,#leistungen-sicherheit,#einsatzgebiete,section[id^="faq-berlin-"],.en-home-block.shade) {
+  background:var(--field-paper)!important; border-block:1px solid var(--field-line);
+}
+[data-retter-template] :is(.section-tag,.retter-why__eyebrow,.en-home-block .kicker) {
+  display:block; font-size:.8rem!important; font-weight:700!important; text-transform:none!important;
+  letter-spacing:.025em!important; margin-block:0 .6rem!important;
+}
+[data-retter-template] :is(.steps-grid,.service-grid) { gap:0!important; border-top:1px solid var(--field-line); }
+[data-retter-template] .steps-grid .step-line { display:none!important; }
+[data-retter-template] .steps-grid .step-item {
+  text-align:left!important; padding:16px 13px 15px!important; border-bottom:1px solid var(--field-line); min-width:0;
+}
+[data-retter-template] .steps-grid .step-item p { padding:0!important; }
+[data-retter-template] .steps-grid .step-circle {
+  width:36px!important; height:36px!important; min-width:36px; border-radius:var(--field-radius)!important;
+  background:transparent!important; box-shadow:none!important; border:1px solid var(--field-line);
+  color:var(--field-red)!important; margin:0 0 9px!important; font-size:1rem!important;
+}
+[data-retter-template] .steps-grid .step-circle i { color:inherit!important; font-size:inherit!important; }
+[data-retter-template] .service-grid .service-card,.retter-field-service {
+  box-shadow:none!important; border:0!important; border-radius:0!important; min-height:0!important;
+  height:auto!important; text-align:left!important; padding:20px!important;
+  border-bottom:1px solid var(--field-line)!important; transform:none!important;
+}
+[data-retter-template] .service-grid .service-icon { display:block!important; text-align:left!important; }
+[data-retter-template] .service-grid .service-icon>i {
+  display:inline-block; font-size:1.28rem!important; color:var(--field-red)!important;
+  margin:0 0 7px!important; text-shadow:none!important;
+}
+[data-retter-template] .service-grid .service-icon h3 { margin:0!important; }
+[data-retter-template] :is(.problem-grid .card-v3,.review-card,.about-img,.retter-kostenRow,.ld-faq-app-card,.ratgeber-block,.retter-field-card) {
+  box-shadow:none!important; border-radius:var(--field-radius)!important; transform:none;
+}
+[data-retter-template] :is(.problem-grid .card-v3,.review-card,.retter-kostenRow,.ld-faq-app-card,.retter-field-card) { border:1px solid var(--field-line)!important; }
+[data-retter-template] .ld-faq-app-card { margin-bottom:8px; }
+[data-retter-template] .ld-faq-app-header { min-height:48px; }
+[data-retter-template] .retter-kostenRow { opacity:1!important; transform:none!important; }
+[data-retter-template] :is(.anchor-nav-section,.ratgeber-block,.retter-field-nav) {
+  background:var(--field-paper)!important; padding-block:25px!important; border-block:1px solid var(--field-line); box-shadow:none!important;
+}
+[data-retter-template] .anchor-container { gap:0 22px!important; }
+[data-retter-template] .anchor-container .anchor-link { border-bottom:1px solid var(--field-line); border-radius:0!important; padding:10px 3px!important; box-shadow:none!important; }
+[data-retter-template] .retter-field-card p { color:var(--field-muted)!important; }
+[data-retter-template] #local-help details {
+  background:transparent!important; box-shadow:none!important; border:0!important; border-radius:0!important;
+  border-top:1px solid var(--field-line)!important; padding:0!important; margin:0!important;
+}
+[data-retter-template] #local-help details:last-of-type { border-bottom:1px solid var(--field-line)!important; }
+[data-retter-template] #local-help details>summary { padding:14px 0!important; cursor:pointer; font-weight:680; }
+[data-retter-template] #local-help details>p { max-width:68ch; color:#424143; padding:0 0 12px!important; }
+[data-retter-template] #local-help a:not([class]),[data-retter-template] .retter-field-links a { text-decoration:underline!important; text-underline-offset:.2em; }
+[data-retter-template] #local-index .retter-local-area-links { grid-template-columns:repeat(auto-fit,minmax(min(204px,100%),1fr)); gap:0 22px; }
+[data-retter-template] #local-index .retter-local-area-links a {
+  background:none; border:0; border-radius:0; border-bottom:1px solid var(--field-line);
+  padding:10px 0; justify-content:space-between;
+}
+[data-retter-template] #local-index .retter-local-area-links a::after { content:"›"/""; font-size:1.2rem; color:var(--field-red); }
+[data-retter-template] #retter-coverage-map .zonemap-frame { box-shadow:none!important; border-radius:var(--field-radius)!important; border:1px solid var(--field-line); }
+[data-retter-template] :where(main) :is(.mobile-hand-overlay,.retter-field-redundant,.retter-winter-fx-v2,.retter-winter-fx-v3,.retter-winter-fx-v4,.retter-winter-fx-v5) { display:none!important; }
+[data-retter-template] footer:not(.footer) { background:#151518!important; border-top:2px solid #b91c2d; }
+[data-retter-template] footer a { text-underline-offset:.22em; }
+[data-retter-template] footer a:hover { text-decoration:underline; }
+
+/* Different destinations, one visual system. */
+[data-retter-template="blog"],[data-retter-template="editorial"],[data-retter-template="legal"] { background:var(--field-paper)!important; }
+[data-retter-template] :is(.top,.footer) { background:#151518!important; box-shadow:none!important; }
+[data-retter-template="blog"] .intro {
+  border-bottom:1px solid #9c9690; margin-bottom:18px;
+  padding-block:clamp(24px,6vw,64px) 26px!important;
+}
+[data-retter-template="blog"] .intro h1,[data-retter-template="editorial"] main h1 {
+  font-size:clamp(1.95rem,5vw,4rem)!important; line-height:1.07!important; letter-spacing:-.044em;
+}
+[data-retter-template="blog"] main .cards { gap:0 24px; }
+[data-retter-template="blog"] main .cards .card {
+  background:none; border:0; border-radius:0; border-bottom:1px solid var(--field-line); padding-block:8px;
+}
+[data-retter-template="blog"] main .cards .card .cardtext { padding-inline:0; }
+[data-retter-template="blog"] main .cards .card:has(.thumb):first-child { background:#fff; margin-block:5px 14px; padding:0; }
+[data-retter-template="blog"] main .cards .card:has(.thumb):first-child .cardtext { padding:clamp(15px,3vw,30px); }
+[data-retter-template="editorial"] main.frame article.article { box-shadow:none; border:0; background:none; }
+[data-retter-template="editorial"] :is(main article,main section,.article) >p { font-size:1.045rem; line-height:1.67; }
+[data-retter-template="editorial"] .article .lead,.retter-field-standfirst { border-left:3px solid var(--field-red); padding-left:14px; }
+[data-retter-template="editorial"] .prose { max-width:76ch; }
+[data-retter-template="editorial"] .prose :is(p,li) { line-height:1.72; }
+[data-retter-template="editorial"] .prose h2 { margin-block:1.6em .5em; letter-spacing:-.025em; }
+[data-retter-template="editorial"] .article .heroimg { border-radius:var(--field-radius); }
+[data-retter-template="legal"] main.legal-page>section:first-of-type { background:var(--field-paper)!important; }
+[data-retter-template="legal"] main.legal-page>section:first-of-type h1 { border-left:4px solid var(--field-red); padding-left:14px; text-align:left!important; }
+[data-retter-template="contact"] :is(.contact-container,.info-container) {
+  background:#1c1c1f!important; backdrop-filter:none!important; border-radius:var(--field-radius); border-color:#605c61;
+}
+[data-retter-template="contact"] .contact-container h1 { font-size:clamp(1.65rem,4vw,3rem)!important; line-height:1.1; max-width:18ch; }
+[data-retter-template="contact"] .info-container h2 { font-size:clamp(1.2rem,2.7vw,1.75rem); line-height:1.2; }
+[data-retter-template="contact"] .info-container .info-item {
+  border-top:1px solid var(--field-rule); margin:0!important; padding:12px 0!important;
+}
+[data-retter-template="contact"] .contact-container a[href*="berlin-retter.de/kontakt"] {
+  display:inline-flex; align-items:center; background:var(--field-red); color:#fff!important;
+  border-radius:var(--field-radius); padding:11px 15px; min-height:44px; margin-top:8px;
+}
+@media(max-width:680px) {
+  [data-retter-template] :is(main > section,.retter-home-hero ~ section) :is(.section-title,h2.route-field-heading) { margin-bottom:17px!important; }
+  [data-retter-template] :is(.about-grid,.problem-grid) { grid-template-columns:minmax(0,1fr)!important; }
+  [data-retter-template] .steps-grid .step-item { padding-inline:8px!important; }
+}
+@media(prefers-reduced-motion:reduce) {
+  [data-retter-template] .retter-fixed-nav *,[data-retter-template] main :is(.fadein,.reveal,.animate-left,.btn-fly-in-observe) {
+    animation:none!important; transition:none!important; transform:none!important;
+  }
+  [data-retter-template] main :is(.fadein,.reveal,.animate-left,.btn-fly-in-observe) { opacity:1!important; }
+}
+
+[data-retter-template] #preisrechner.calc-section { background:var(--field-paper); padding-top:clamp(23px,4vw,47px); padding-bottom:clamp(24px,4vw,48px); }
+[data-retter-template] #preisrechner .calc-card { box-shadow:none; border-color:var(--field-line); border-radius:var(--field-radius); }
+[data-retter-template] #preisrechner .calc-heading h2 {
+  letter-spacing:-.032em; line-height:1.13; padding-left:12px; border-left:4px solid var(--field-red);
+}
+[data-retter-template] #preisrechner .calc-output { border-color:var(--field-line); }
+[data-retter-template] #preisrechner .calc-quote { border-radius:var(--field-radius); box-shadow:none; }
+[data-retter-template] #preisrechner .calc-actions a { min-height:44px; border-radius:var(--field-radius); }
+[data-retter-template] #preisrechner :is(input,select):focus-visible { outline:2px solid #1661a6; outline-offset:2px; }
+[data-retter-template] .retter-local-hero .retter-local-wrap { position:relative; z-index:2; }
+[data-retter-template="home"] .en-home-block .card,[data-retter-template="home"] #services .card {
+  box-shadow:none; border-color:var(--field-line); border-radius:var(--field-radius);
+}
+[data-retter-template="home"] .en-home-block .wrap>h2,[data-retter-template="home"] #services>h2 {
+  font-size:var(--field-title); line-height:1.14; letter-spacing:-.028em; border-left:4px solid var(--field-red); padding-left:15px;
+}
+@media(min-width:1100px){
+  [data-retter-template] :is(.retter-home-hero .hero-content,.retter-service-hero .hero-content,.retter-local-hero .retter-local-wrap) {
+    --field-hero-left:clamp(36px,calc((100vw - 1200px) / 2),24vw);
+    width:min(49rem,calc(57vw - var(--field-hero-left) - 25px))!important;
+  }
+}
+
+[data-retter-template="service"] .service-hero .heroInner { padding-block:clamp(23px,5.5vw,77px); }
+[data-retter-template="service"] .service-hero h1,[data-retter-template="contact"] #content>.hero h1 {
+  font-size:clamp(2rem,4.7vw,4.28rem)!important; line-height:1.04; letter-spacing:-.043em;
+}
+[data-retter-template="service"] .service-hero .kicker,[data-retter-template="contact"] #content>.hero .kicker {
+  color:var(--field-light-red); letter-spacing:.03em; text-transform:none;
+}
+[data-retter-template="service"] :is(.service-quote,.service-related) {
+  border-radius:var(--field-radius)!important; box-shadow:none!important;
+}
+[data-retter-template="service"] .service-quote { border-color:#68636a!important; background:#1b1b1f!important; }
+[data-retter-template="service"] .service-rateline strong { color:#fff!important; letter-spacing:-.025em; font-variant-numeric:tabular-nums; }
+[data-retter-template="service"] .service-info :is(.rate,details) { border-color:var(--field-line); }
+[data-retter-template="service"] .service-info h2 {
+  letter-spacing:-.025em; line-height:1.16; border-left:4px solid var(--field-red); padding-left:13px;
+}
+[data-retter-template] :is(.service-hero,[data-retter-template="contact"] #content>.hero) .actions a {
+  border-radius:var(--field-radius)!important; box-shadow:none!important;
+}
+[data-retter-template] :is(.service-hero,[data-retter-template="contact"] #content>.hero) .actions a[href^="tel:"] { background:var(--field-red)!important; }
+[data-retter-template] :is(.service-hero,[data-retter-template="contact"] #content>.hero) .actions a:not([href^="tel:"]) {
+  background:#1b1b1f!important; color:white!important; border:1px solid #9a969c;
+}
+[data-retter-template="contact"] #content>.hero { background:var(--field-night); }
+[data-retter-template="contact"] #content .heroPhoto { border-radius:var(--field-radius); }
+[data-retter-template="contact"] #content>section.block { padding-block:var(--field-gap); }
+[data-retter-template="contact"] #content>section.block ul { padding-inline-start:0; list-style:none; }
+[data-retter-template="contact"] #content>section.block li { padding:9px 0; border-top:1px solid var(--field-line); }
+[data-retter-template="contact"] #content>section.block a { text-underline-offset:.2em; }
+[data-retter-template="directory"] #local-index h1 {
+  font-size:clamp(1.95rem,5vw,3.8rem); line-height:1.06; letter-spacing:-.039em;
+  border-left:4px solid var(--field-red); padding-left:14px; margin-bottom:.45em;
+}
+
+/* Final breakpoint and film-strip review. */
+[data-retter-template] main:is(.retter-service-page,.retter-local-page) header.glass.retter-fixed-nav {
+  background:#151518!important;
+}
+[data-retter-template] header.retter-fixed-nav a.btn.btn-primary-green {
+  border-radius:var(--field-radius)!important; box-shadow:none!important;
+  background:transparent!important; border:1px solid #625f62!important; color:#fff!important;
+}
+[data-retter-template] header.retter-fixed-nav a.btn.btn-primary-green:hover { background:#343238!important; }
+[data-retter-template] .retter-service-hero .retter-service-actions { margin-top:12px!important; }
+[data-retter-template] .retter-home-hero .hero-content .line { display:block!important; line-height:1.04!important; }
+[data-retter-template] .retter-home-hero .retter-hero-question { display:block!important; line-height:1.08!important; margin:4px 0 0!important; }
+[data-retter-template] .retter-home-hero .hero-content :is(.heartbeat-wrapper2,.whatsup) {
+  min-height:0!important; height:auto!important; margin:0!important; padding:0!important;
+}
+[data-retter-template] .retter-home-hero .hero-content .heartbeat-wrapper2 { margin-top:12px!important; }
+[data-retter-template] .retter-home-hero .hero-content .retter-main-call { margin:0!important; }
+[data-retter-template] .retter-home-hero .hero-content .retter-hero-terms { margin-block:10px 0!important; }
+[data-retter-template] .retter-home-hero .hero-content .retter-hero-notdienst { font-size:clamp(1rem,2.4vw,1.3rem)!important; }
+@media(min-width:1100px){
+  [data-retter-template] .retter-home-hero.hero { padding-top:clamp(120px,11vw,155px)!important; padding-bottom:46px!important; }
+  [data-retter-template] .retter-home-hero .hero-content .hero-title {
+    font-size:clamp(2.35rem,3.8vw,3.85rem)!important; padding:0!important; min-height:0!important; height:auto!important;
+  }
+  [data-retter-template] .retter-home-hero .hero-content .line { font-size:inherit!important; padding:0!important; }
+  [data-retter-template] .retter-home-hero .hero-content .retter-hero-question { font-size:.84em!important; padding:0!important; }
+  [data-retter-template] :is(.retter-home-hero,.retter-service-hero,.retter-local-hero)>picture img { filter:brightness(1.13)!important; }
+}
+@media(max-width:900px) {
+  [data-retter-template]:has(header.retter-fixed-nav) > [data-retter-preview-banner] { display:none!important; }
+}
+/* Calculator and pricing remain visible: no decoration can cover a first-screen action. */
+[data-retter-template] :is(.retter-home-hero,.retter-service-hero,.retter-local-hero) h1,
+[data-retter-template] :is(.retter-home-hero,.retter-service-hero,.retter-local-hero) .hero-title>* {
+  text-shadow:none!important;
+}
+
+@media(min-width:1100px){
+  [data-retter-template] .retter-home-hero .hero-content { padding-block-start:26px!important; }
+}
+[data-retter-template="contact"] .contact-container .retter-contact-intro {
+  margin:12px 0 15px; max-width:42ch; line-height:1.55;
+}
+[data-retter-template="contact"] .contact-container .retter-contact-actions { display:flex; flex-wrap:wrap; gap:8px; }
+[data-retter-template="contact"] .contact-container .retter-contact-actions a {
+  display:inline-flex; align-items:center; min-height:44px; padding:8px 12px; text-decoration:none;
+  border:1px solid #8a868a; color:white; border-radius:var(--field-radius); font-weight:700;
+}
+[data-retter-template="contact"] .contact-container .retter-contact-actions a.retter-contact-call {
+  background:var(--field-red); border-color:var(--field-red);
+}
+[data-retter-template="contact"] .contact-container .retter-contact-form-link a[href*="berlin-retter.de/kontakt"] {
+  display:inline; min-height:0; background:transparent; padding:0; border-radius:0; text-decoration:underline;
+}
+[data-retter-template="contact"] .contact-container .retter-contact-form-link { margin:13px 0 0; }

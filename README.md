@@ -1,6 +1,6 @@
 # RETTER Berlin | Public frontend
 
-Editable static working copy of the public website [berlin-retter.de](https://berlin-retter.de/), exported December 20, 2026. Includes 81 rendered pages (DE, RU and EN), public styles and scripts, images, and the client-side price calculator. This is not a full October CMS export.
+Editable static working copy of the public website [berlin-retter.de](https://berlin-retter.de/), exported December 20, 2026. Includes 82 rendered pages (DE, RU and EN), public styles and scripts, images, and the client-side price calculator. This is not a full October CMS export.
 
 ## Run locally
 

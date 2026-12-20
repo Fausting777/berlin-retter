@@ -1,0 +1,80 @@
+/* Four home carousel icons share the same size, stroke and baseline. */
+body[data-retter-template="home"] #leistungen-sicherheit .retter-services-v2 .service-card {
+  align-items:stretch;
+}
+body[data-retter-template="home"] #leistungen-sicherheit .service-grid .service-icon {
+  display:grid!important;
+  grid-template-columns:42px minmax(0,1fr);
+  align-items:center;
+  gap:11px;
+  inline-size:100%;
+  block-size:auto;
+  min-block-size:42px;
+  font-size:1rem;
+  margin:0;
+  padding:0;
+  border-radius:0;
+  background:none;
+}
+body[data-retter-template="home"] #leistungen-sicherheit .service-icon .retter-service-symbol {
+  inline-size:42px;
+  block-size:42px;
+  display:grid;
+  place-items:center;
+  box-sizing:border-box;
+  background:#202023;
+  color:#ff787f;
+  border:1px solid #63535a;
+  border-radius:5px;
+}
+body[data-retter-template="home"] #leistungen-sicherheit .retter-service-symbol svg {
+  display:block;
+  inline-size:24px;
+  block-size:24px;
+  flex:none;
+}
+body[data-retter-template="home"] #leistungen-sicherheit .service-icon h3 {
+  font-size:1.04rem;
+  line-height:1.25;
+  overflow-wrap:anywhere;
+  min-width:0;
+  margin:0!important;
+}
+body[data-retter-template="home"] #leistungen-sicherheit .service-icon a {
+  text-decoration-thickness:1px!important;
+  text-underline-offset:.2em;
+}
+@media(min-width:1025px){
+  body[data-retter-template="home"] #leistungen-sicherheit .service-grid .service-icon {
+    grid-template-columns:minmax(0,1fr);
+    grid-template-rows:42px auto;
+    align-items:start;
+  }
+}
+@media(max-width:768px){
+  body[data-retter-template="home"] #leistungen-sicherheit .services-dots {
+    gap:2px;
+    margin-top:10px;
+  }
+  body[data-retter-template="home"] #leistungen-sicherheit .services-dots button.dot {
+    display:grid;
+    place-items:center;
+    width:44px;
+    height:44px;
+    border-radius:5px;
+    border:0;
+    background:transparent;
+    padding:0;
+  }
+  body[data-retter-template="home"] #leistungen-sicherheit .services-dots button.dot::before {
+    content:"";
+    width:9px;
+    height:9px;
+    border-radius:50%;
+    background:#aba8a6;
+  }
+  body[data-retter-template="home"] #leistungen-sicherheit .services-dots button.dot.is-active::before {
+    background:#bf1f30;
+    box-shadow:0 0 0 2px #bf1f30;
+  }
+}

@@ -1,0 +1,123 @@
+/* RETTER / same visual language as the hero price sheet and service grid. */
+body[data-retter-template] #preisrechner.calc-section {
+  --paper:var(--field-paper,#f6f5f2);
+  --line:var(--field-line,#ddd9d3);
+  --ink:var(--field-ink,#161719);
+  --muted:var(--field-muted,#555456);
+  --red:var(--field-red,#bf1f30);
+  --radius:var(--field-radius,5px);
+  background:var(--paper);
+  padding:clamp(20px,4.2vw,55px) clamp(12px,4vw,36px);
+  scroll-margin-top:106px;
+}
+body[data-retter-template] #preisrechner .calc-card {
+  width:min(100%,1170px);
+  display:grid;
+  grid-template-columns:minmax(0,1.58fr) minmax(0,1fr);
+  border:1px solid var(--line); border-radius:var(--radius);
+  background:#fff; overflow:hidden; box-shadow:none;
+}
+body[data-retter-template] #preisrechner :is(.calc-main,.calc-output) {
+  min-width:0; padding:clamp(17px,3vw,34px);
+}
+body[data-retter-template] #preisrechner .calc-heading {
+  border-inline-start:4px solid var(--red); padding-inline-start:13px;
+}
+body[data-retter-template] #preisrechner .calc-heading h2 {
+  color:var(--ink); font-size:clamp(1.6rem,3vw,2.4rem); line-height:1.08; letter-spacing:-.034em;
+  padding:0; border:0; margin:0;
+}
+body[data-retter-template] #preisrechner .calc-heading p {
+  margin:7px 0 0; color:var(--muted); line-height:1.45; font-size:.96rem; font-weight:400;
+}
+body[data-retter-template] #preisrechner .calc-form { gap:16px; margin-top:18px; }
+body[data-retter-template] #preisrechner .calc-panel { gap:14px; }
+body[data-retter-template] #preisrechner :is(.calc-choices,.calc-visit,.calc-locked,.rtr-appt-inputs) { gap:12px; }
+body[data-retter-template] #preisrechner .calc-modes {
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0;
+  background:#f6f5f2; border:1px solid #bfbac0; padding:0; border-radius:var(--radius);
+}
+body[data-retter-template] #preisrechner .calc-form .calc-modes label {
+  min-height:47px; height:auto; font-size:.92rem; padding:9px 10px;
+  justify-content:center; text-align:center; gap:7px; color:var(--ink);
+  box-shadow:none; border:0; border-radius:0; line-height:1.25;
+}
+body[data-retter-template] #preisrechner .calc-modes label+label { border-inline-start:1px solid #bfbac0; }
+body[data-retter-template] #preisrechner .calc-modes label:has(:checked) {
+  color:#981827; background:#fff0f1; box-shadow:inset 0 -3px 0 var(--red);
+}
+body[data-retter-template] #preisrechner .calc-modes label:focus-within { outline:2px solid #1661a6; outline-offset:2px; z-index:1; }
+body[data-retter-template] #preisrechner .calc-modes svg { width:17px; height:17px; flex:none; }
+body[data-retter-template] #preisrechner .calc-form label { line-height:1.32; }
+body[data-retter-template] #preisrechner .calc-form :is(select,input[type="text"],input[type="tel"],input[type="date"],input[type="time"],textarea) {
+  font-size:16px; border-radius:var(--radius); border-color:#a6a0a5; color:var(--ink); background-color:#f8f7f5;
+}
+body[data-retter-template] #preisrechner .calc-form input::placeholder { color:#625e61; opacity:1; }
+body[data-retter-template] #preisrechner :is(.calc-hint,.calc-class-help,.rtr-key-guide>p,.rtr-key-brand-tip,.rtr-key-grade-tip) {
+  color:var(--muted); line-height:1.42; font-size:.88rem;
+}
+body[data-retter-template] #preisrechner :is(button.postcode-choice,.rtr-key-grid button) {
+  box-shadow:none; border-radius:var(--radius); min-height:44px; background:#fff; border-color:#a6a0a5;
+}
+body[data-retter-template] #preisrechner :is(.postcode-choice,.rtr-key-grid button)[aria-pressed="true"] {
+  border-color:var(--red); box-shadow:inset 0 0 0 1px var(--red); background:#fff0f1; color:#981827;
+}
+body[data-retter-template] #preisrechner .rtr-key-grid button svg { flex:none; }
+body[data-retter-template] #preisrechner .calc-output {
+  color:#fff; background:var(--field-night,#141416); border:0; border-inline-start:1px solid #373439;
+  display:grid; grid-template-columns:minmax(0,1fr); align-content:start; gap:16px;
+}
+body[data-retter-template] #preisrechner .calc-quote {
+  min-height:0; color:#fff; background:none; padding:0; border:0; border-radius:0; box-shadow:none;
+}
+body[data-retter-template] #preisrechner .result-label {
+  color:#ff828c; font-weight:700; font-size:.88rem; letter-spacing:.01em; margin:0 0 8px;
+}
+body[data-retter-template] #preisrechner .result-main { line-height:1.42; }
+body[data-retter-template] #preisrechner .result-group-title { margin:13px 0 4px; font-size:.96rem; }
+body[data-retter-template] #preisrechner .result-price {
+  color:white; font-variant-numeric:tabular-nums; font-size:clamp(1.8rem,4vw,2.8rem);
+  line-height:1.12; margin:6px 0 10px; letter-spacing:-.037em;
+}
+body[data-retter-template] #preisrechner :is(.result-description,.rtr-eta p) {
+  color:#dedbde; font-size:.89rem; line-height:1.5;
+}
+body[data-retter-template] #preisrechner .result-row {
+  border-color:#504d52; padding:8px 0; line-height:1.35; font-size:.93rem;
+}
+body[data-retter-template] #preisrechner .result-row strong { font-variant-numeric:tabular-nums; }
+body[data-retter-template] #preisrechner .rtr-eta {
+  background:#202023; color:#fff; border:1px solid #525054; border-inline-start:3px solid #ff6a73;
+  padding:10px 12px; border-radius:var(--radius);
+}
+body[data-retter-template] #preisrechner .calc-actions {
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); align-items:stretch; gap:8px;
+}
+body[data-retter-template] #preisrechner .calc-actions .button {
+  background:transparent; min-width:0; min-height:46px; padding:8px 10px;
+  border:1px solid #938e93; border-radius:var(--radius); font-size:.9rem; white-space:normal;
+  text-align:center; justify-content:center; color:#fff; box-shadow:none;
+}
+body[data-retter-template] #preisrechner .calc-actions .button:hover { background:#312e33; }
+body[data-retter-template] #preisrechner .calc-actions a[href^="tel:"] {
+  grid-column:1/-1; background:var(--red); border-color:var(--red); color:#fff;
+}
+body[data-retter-template] #preisrechner .calc-actions a[href^="tel:"]:hover { background:#a51524; }
+body[data-retter-template] #preisrechner .calc-actions .button svg { flex:none; }
+body[data-retter-template] #preisrechner .calc-actions a:focus-visible { outline:2px solid #ffd46b; outline-offset:2px; }
+body[data-retter-template] #preisrechner .rtr-appt {
+  margin:2px 0 0; padding:13px; border-radius:var(--radius); border-color:var(--line); background:var(--paper);
+}
+body[data-retter-template] #preisrechner .rtr-appt legend { color:var(--ink); }
+body[data-retter-template] #preisrechner .rtr-appt-button {
+  background:var(--red); border-radius:var(--radius); min-height:46px; text-align:center;
+}
+body[data-retter-template] #preisrechner .rtr-appt-button:not(:disabled):hover { background:#a51524; }
+@media(max-width:750px){
+  body[data-retter-template] #preisrechner .calc-card { grid-template-columns:minmax(0,1fr); }
+  body[data-retter-template] #preisrechner .calc-output { border-inline-start:0; border-block-start:1px solid #4d494d; }
+}
+@media(max-width:375px){
+  body[data-retter-template] #preisrechner :is(.calc-visit,.rtr-key-grid) { grid-template-columns:minmax(0,1fr); }
+  body[data-retter-template] #preisrechner .calc-modes label { font-size:.85rem!important; }
+}

@@ -1,0 +1,202 @@
+
+/* RETTER / Unslop polish, preview only. Existing photo, layout order and palette stay. */
+body[data-retter-template] {
+  --rtr-ink:#11161e;
+  --rtr-surface:#fff;
+  --rtr-paper:#f6f7f8;
+  --rtr-line:#dce1e6;
+  --rtr-muted:#4f5864;
+  --rtr-red:#b91c2d;
+  --rtr-red-light:#ff555b;
+  --rtr-night:#101722;
+  --rtr-night-muted:#d1d9e3;
+  --rtr-space:clamp(28px,5vw,64px);
+  --rtr-radius:10px;
+}
+[data-retter-template] :where(a,button,summary,input,select,textarea):focus-visible {
+  outline:2px solid #2876c8;
+  outline-offset:3px;
+}
+[data-retter-template] :is(header.retter-fixed-nav,.retter-home-hero,.retter-service-hero,.retter-local-hero) :where(a,button):focus-visible {
+  outline-color:#fff;
+}
+[data-retter-template] :is(.retter-home-hero,.retter-service-hero,.retter-local-hero) h1 {
+  letter-spacing:-.025em;
+  text-wrap:balance;
+}
+[data-retter-template] .retter-home-hero h1.hero-title {
+  color:#fff;
+  overflow:visible;
+}
+[data-retter-template] .retter-home-hero :is(h1.hero-title,h1.hero-title .line,h1.hero-title .retter-hero-question) {
+  animation:none!important;
+  transform:none!important;
+  opacity:1!important;
+}
+[data-retter-template] .retter-home-hero .retter-hero-question { color:var(--rtr-red-light); }
+[data-retter-template] .retter-home-hero .retter-hero-notdienst { transform:none!important; animation:none!important; margin:0 0 12px!important; opacity:1!important; }
+[data-retter-template] :is(.retter-home-hero .retter-hero-prices > div,.retter-local-hero .retter-local-price,.retter-service-hero .retter-hero-price) {
+  background:#141a23;
+  border-color:#4b5461;
+  box-shadow:none;
+  border-radius:var(--rtr-radius);
+}
+[data-retter-template] :is(.retter-hero-prices,.retter-local-prices,.retter-service-hero) strong { font-variant-numeric:tabular-nums; }
+[data-retter-template] :is(.retter-home-hero .retter-hero-price-note,.retter-service-hero .retter-service-price-note,.retter-local-hero .retter-local-hours,.retter-local-hero .retter-local-price small) {
+  color:var(--rtr-night-muted)!important;
+  opacity:1!important;
+}
+[data-retter-template] .retter-local-hero .retter-local-hours { line-height:1.45; }
+[data-retter-template] .retter-local-hero .retter-local-status { color:#e4e9ef; }
+[data-retter-template] .retter-local-hero .retter-local-status::before {
+  content:"";
+  display:inline-block;
+  vertical-align:.1em;
+  width:7px;
+  height:7px;
+  margin-inline-end:.52em;
+  border-radius:50%;
+  background:var(--rtr-red-light);
+}
+[data-retter-template] :is(.retter-home-hero,.retter-service-hero,.retter-local-hero) a[href^="tel:"] {
+  animation:none!important;
+  box-shadow:none!important;
+}
+[data-retter-template] :is(.retter-home-hero .retter-main-call,.retter-local-actions a[href^="tel:"],.retter-service-hero a.btn-primary[href^="tel:"]) {
+  background:var(--rtr-red)!important;
+  color:#fff!important;
+  border-color:var(--rtr-red)!important;
+  border-radius:var(--rtr-radius)!important;
+}
+[data-retter-template] :is(.retter-home-hero .retter-main-call,.retter-local-actions a[href^="tel:"],.retter-service-hero a.btn-primary[href^="tel:"]):hover {
+  background:#9f1726!important;
+}
+[data-retter-template] .retter-local-actions a:not([href^="tel:"]) {
+  background:transparent!important;
+  border:1px solid #9da9b7!important;
+  color:#fff!important;
+  border-radius:var(--rtr-radius)!important;
+}
+[data-retter-template] .retter-local-actions a:not([href^="tel:"]):hover { background:#283140!important; }
+[data-retter-template] :is(.retter-winter-fx-v2,.retter-winter-fx-v3,.retter-winter-fx-v4,.retter-winter-fx-v5) { display:none!important; }
+
+[data-retter-template="home"] main :is(#kundenbewertungen,#oeffnungszeiten,#so-funktionierts,#ueber-uns,#leistungen-sicherheit,#faq) {
+  padding-block:var(--rtr-space)!important;
+}
+[data-retter-template="home"] :is(#kundenbewertungen,#leistungen-sicherheit) { background:var(--rtr-paper)!important; }
+[data-retter-template="home"] .en-home-block .kicker,
+[data-retter-template="blog"] .intro .eyebrow {
+  text-transform:none;
+  letter-spacing:.015em;
+  font-size:.875rem;
+  font-weight:650;
+  color:var(--rtr-red);
+}
+[data-retter-template="home"] #einsatzgebiete { border-radius:0!important; }
+[data-retter-template="service"] :is(.anchor-nav-section,.ld-faq-app-wrapper,.retter-kosten) {
+  padding-block:var(--rtr-space);
+}
+[data-retter-template="service"] .anchor-nav-section { box-shadow:none; }
+[data-retter-template="district"] :is(section[id^="leistungen-berlin-"],section[id^="faq-berlin-"],section[id^="map-berlin-"]) {
+  padding-block:var(--rtr-space)!important;
+}
+[data-retter-template="district"] section#ablauf { padding-block:var(--rtr-space)!important; }
+[data-retter-template="service"] .retter-service-hero .hero-title { font-weight:740; }
+[data-retter-template="district"] .retter-local-hero .retter-local-prices { gap:8px; }
+[data-retter-template="district"] .retter-local-hero .retter-local-actions > a { min-height:44px; }
+[data-retter-template="directory"] #local-index {
+  background:var(--rtr-paper);
+  padding-block:var(--rtr-space);
+}
+[data-retter-template="directory"] #local-index h1,
+[data-retter-template="directory"] #local-index p { max-inline-size:62ch; }
+[data-retter-template="directory"] #local-index .retter-local-area-links {
+  display:grid!important;
+  grid-template-columns:repeat(auto-fit,minmax(min(156px,100%),1fr));
+  gap:8px 12px;
+  list-style:none;
+  padding:0;
+  margin-block:20px;
+}
+[data-retter-template="directory"] #local-index .retter-local-area-links a {
+  display:flex;
+  align-items:center;
+  min-height:44px;
+  padding:7px 10px;
+  border:1px solid var(--rtr-line);
+  border-radius:8px;
+  background:var(--rtr-surface);
+  color:var(--rtr-ink);
+  text-decoration:underline;
+  text-decoration-color:#8e97a2;
+  text-underline-offset:.18em;
+}
+[data-retter-template="directory"] #local-index .retter-local-area-links li { min-width:0; margin:0; }
+[data-retter-template="directory"] #local-index .retter-local-area-links a:hover { color:var(--rtr-red); border-color:#bf6b73; }
+
+[data-retter-template="blog"] { background:var(--rtr-paper); }
+[data-retter-template="blog"] :is(.top,.footer),[data-retter-template="editorial"] :is(.top,.footer) {
+  background:var(--rtr-night);
+}
+[data-retter-template="blog"] .intro { padding-block:clamp(20px,4vw,36px); }
+[data-retter-template="blog"] .intro .lead { max-inline-size:65ch; color:var(--rtr-muted); }
+[data-retter-template="blog"] main .cards { gap:16px; }
+[data-retter-template="blog"] main .cards .card {
+  box-shadow:none;
+  border:1px solid var(--rtr-line);
+  border-radius:var(--rtr-radius);
+}
+[data-retter-template="blog"] main .cards .card:has(.thumb):first-child { grid-column:1/-1; }
+[data-retter-template="blog"] main .cards .card .cardtext { padding:18px; }
+[data-retter-template="blog"] main .cards .card .cardtext h2 { margin-block:0 8px; }
+[data-retter-template="blog"] main .cards .card .cardtext p { color:var(--rtr-muted); }
+[data-retter-template="blog"] main .cards a:hover .cardtext h2 { color:var(--rtr-red); }
+@media(min-width:700px) {
+  [data-retter-template="blog"] main .cards .card:has(.thumb):first-child > a {
+    display:grid;
+    grid-template-columns:minmax(0,1fr) minmax(0,1.18fr);
+    align-items:center;
+  }
+  [data-retter-template="blog"] main .cards .card:has(.thumb):first-child .thumb { aspect-ratio:16/8; }
+  [data-retter-template="blog"] main .cards .card:has(.thumb):first-child .cardtext { padding:24px; }
+}
+[data-retter-template="editorial"] main h1 { line-height:1.12!important; text-wrap:balance; letter-spacing:-.025em; }
+[data-retter-template="editorial"] :is(main article,main section,.article) >p {
+  max-inline-size:70ch;
+  line-height:1.65;
+}
+[data-retter-template="editorial"] :is(nav[aria-label="Inhalt"],.expert-block-toc) {
+  box-shadow:none;
+  border-color:var(--rtr-line);
+}
+[data-retter-template="legal"] main.legal-page > section:first-of-type :is(p,ul,ol) {
+  max-inline-size:72ch;
+  line-height:1.65;
+}
+[data-retter-template="legal"] main.legal-page > section:first-of-type h1 {
+  font-size:clamp(1.7rem,3vw,2.4rem)!important;
+  line-height:1.15;
+  text-wrap:balance;
+}
+[data-retter-template="contact"] .contact-container,
+[data-retter-template="contact"] .info-container {
+  background:#151b23!important;
+  box-shadow:none!important;
+  border:1px solid #37434f;
+  border-radius:var(--rtr-radius);
+}
+[data-retter-template="contact"] .contact-container :is(p,a),
+[data-retter-template="contact"] .info-container .info-text { color:#e2e8f0; }
+[data-retter-template="contact"] .contact-container a { text-decoration:underline; text-underline-offset:.18em; }
+[data-retter-template] #retter-coverage-map .zonemap-frame { box-shadow:none; }
+
+@media (max-width:767px) {
+  [data-retter-template="editorial"] main h1 { font-size:clamp(1.67rem,7.2vw,2rem)!important; }
+  [data-retter-template="contact"] .contact-container h1 { font-size:clamp(1.65rem,6.8vw,2rem)!important; }
+  [data-retter-template="legal"] main.legal-page > section:first-of-type { padding-top:86px!important; }
+}
+
+
+[data-retter-template="blog"] .thumb img { display:block; }
+[data-retter-template="directory"] #local-index .retter-local-area-links li {display:flex;}
+[data-retter-template="directory"] #local-index .retter-local-area-links li > a {width:100%;}

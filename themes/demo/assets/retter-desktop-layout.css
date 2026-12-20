@@ -1,0 +1,14 @@
+/* Shared desktop layout, matched to the published October CMS theme. */
+@media (min-width:901px){
+  header.retter-fixed-nav > .container { height:100% !important; }
+  header.retter-fixed-nav .nav-links { align-self:stretch; align-items:center; }
+  header.retter-fixed-nav .nav-links .nav-dropdown { align-self:stretch; display:flex !important; align-items:center; }
+  header.retter-fixed-nav .nav-links .nav-dropdown > .dropdown-content { top:100%; bottom:auto; left:0; margin-top:0; }
+
+  /* Reserve the masthead's own height before the two inner-page heroes. */
+  main:is(.retter-service-page,.retter-local-page) header.glass.retter-fixed-nav {
+    position:relative;
+    inset:auto;
+    background:rgba(16,23,34,.97) !important;
+  }
+}

@@ -3962,7 +3962,7 @@ color:#d40000;
  
 
 
-<link rel="stylesheet" href="../coverage-map/coverage-map.css">
+<link rel="stylesheet" href="../coverage-map/coverage-map.css?v=auto">
 </head>
 <body>
 
@@ -5612,11 +5612,7 @@ html[lang="ru"] main > .seo-ratgeber-section > .container > div:first-of-type { 
 <p style="text-align:center;margin:0 0 16px"><a href="/ru/rayony/index.html">Посмотреть цены по районам</a></p>
 <div style="width:min(100%,680px);margin:0 auto 30px"><figure class="zoneimg zonemap-wrap" id="retter-coverage-map">
   <div class="zonemap-frame">
-    <div class="zonemap-skel"><div class="zonemap-load">
-      <img class="zonemap-preview" src="../coverage-map/einsatzgebiet.webp" alt="Карта районов выезда RETTER в Берлине и окрестностях" loading="lazy" decoding="async">
-      <small class="zonemap-preview-credit">Картографическая основа: <a href="https://gdi.berlin.de/">Geoportal Berlin</a></small>
-      <p>При загрузке интерактивной карты ваш IP-адрес передаётся OpenStreetMap.</p><button type="button" class="btn" aria-controls="einsatz-map" hidden>Загрузить интерактивную карту</button>
-    </div><span class="zonemap-status" role="status" hidden>Загрузка карты…</span></div>
+    <div class="zonemap-skel"><span class="zonemap-status" role="status">Загрузка карты…</span></div>
     <div class="zonemap" id="einsatz-map" role="region" aria-label="Карта районов выезда RETTER в Берлине и окрестностях"></div>
     <div class="zonemap-actions" hidden>
       <button type="button" class="zonemap-reset" aria-controls="einsatz-map">Обзор</button>
@@ -5625,8 +5621,10 @@ html[lang="ru"] main > .seo-ratgeber-section > .container > div:first-of-type { 
   </div>
   <script type="application/json" id="einsatz-map-data">{"lat":52.4355,"lon":13.259,"places":[{"name":"Целендорф","lat":52.4355,"lon":13.259,"slug":"berlin-zehlendorf","url":"rayony/berlin-zehlendorf/index.html","zone":true},{"name":"Далем","lat":52.457,"lon":13.29,"slug":"berlin-dahlem","url":"rayony/berlin-dahlem/index.html","zone":true},{"name":"Николасзе","lat":52.4313,"lon":13.2007,"slug":"berlin-nikolassee","url":"rayony/berlin-nikolassee/index.html","zone":true},{"name":"Ванзе","lat":52.4218,"lon":13.1511,"slug":"berlin-wannsee","url":"rayony/berlin-wannsee/index.html","zone":true},{"name":"Шлахтензе","lat":52.443,"lon":13.2114,"slug":"berlin-schlachtensee","url":"rayony/berlin-schlachtensee/index.html","zone":true},{"name":"Лихтерфельде","lat":52.4299,"lon":13.3185,"slug":"berlin-lichterfelde","url":"rayony/berlin-lichterfelde/index.html","zone":true},{"name":"Штеглиц","lat":52.456,"lon":13.3224,"slug":"berlin-steglitz","url":"rayony/berlin-steglitz/index.html","zone":true},{"name":"Грюневальд","lat":52.4912,"lon":13.265,"slug":"berlin-grunewald","url":"rayony/berlin-grunewald/index.html","zone":true},{"name":"Тельтов","lat":52.4024,"lon":13.2679,"slug":"berlin-teltow","url":"rayony/berlin-teltow/index.html","zone":false},{"name":"Кляйнмахнов","lat":52.4076,"lon":13.2232,"slug":"berlin-kleinmachnow","url":"rayony/berlin-kleinmachnow/index.html","zone":false},{"name":"Штансдорф","lat":52.39,"lon":13.213,"slug":"schluesseldienst-stahnsdorf","url":"rayony/schluesseldienst-stahnsdorf/index.html","zone":false},{"name":"Вильмерсдорф","lat":52.4871,"lon":13.3195,"slug":"schluesseldienst-wilmersdorf","url":"rayony/schluesseldienst-wilmersdorf/index.html","zone":false},{"name":"Шарлоттенбург","lat":52.5162,"lon":13.3041,"slug":"schluesseldienst-berlin-charlottenburg","url":"rayony/schluesseldienst-berlin-charlottenburg/index.html","zone":false},{"name":"Темпельхоф-Шёнеберг","lat":52.4735,"lon":13.365,"slug":"berlin-tempelhof-schoeneberg","url":"rayony/berlin-tempelhof-schoeneberg/index.html","zone":false}]}</script>
   <figcaption class="zonemap-cap" hidden><span class="zonemap-leg"><i class="zonemap-dot zone"></i>Ближняя зона</span><span class="zonemap-leg"><i class="zonemap-dot"></i>Место вызова</span></figcaption>
+  <p class="zonemap-provider">Картографические данные: OpenStreetMap. При загрузке карты IP-адрес передаётся OpenStreetMap.</p>
 </figure>
-<script defer src="../coverage-map/coverage-map.js"></script></div>
+<noscript><p>Для карты нужен JavaScript. <a href="#einsatzgebiete">Посмотреть районы выезда</a></p></noscript>
+<script defer src="../coverage-map/coverage-map.js?v=auto"></script></div>
 
         <p style="text-align: center; color: #666; margin-bottom: 40px; line-height: 1.6;">
             Если вы стоите перед закрытой дверью, каждая минута имеет значение. Я работаю напрямую из <strong>Целендорфа (14163)</strong> 

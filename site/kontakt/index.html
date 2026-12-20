@@ -3922,6 +3922,7 @@ border-radius:0px;
 <link rel="alternate" hreflang="de" href="https://berlin-retter.de/kontakt">
 <link rel="alternate" hreflang="en" href="https://berlin-retter.de/en/contact">
 <link rel="alternate" hreflang="x-default" href="https://berlin-retter.de/kontakt">
+<link rel="stylesheet" href="../coverage-map/coverage-map.css?v=auto">
 </head>
 <body>
 
@@ -4587,10 +4588,21 @@ header .logo[data-retter-compact-logo] > div:first-child:not(.slideBlock){margin
             Einsatzgebiet: Berlin & Umgebung
         </h2>
         
-        <a href="/index.html#einsatzgebiete" style="display:block;max-width:680px;margin:0 auto;text-align:center;color:#fff;text-decoration:underline;">
-            <img src="/storage/app/media/retter-einsatzgebiet-berlin-suedwest-v3.webp" alt="Karte der RETTER-Einsatzgebiete in Berlin-Südwest und Umgebung" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:15px;border:1px solid #333;">
-            <span style="display:inline-block;margin-top:12px;">Interaktive Karte öffnen</span>
-        </a>
+        <figure class="zoneimg zonemap-wrap" id="retter-coverage-map">
+  <div class="zonemap-frame">
+    <div class="zonemap-skel"><span class="zonemap-status" role="status">Karte wird geladen…</span></div>
+    <div class="zonemap" id="einsatz-map" role="region" aria-label="RETTER-Einsatzgebiet in Berlin und Umgebung"></div>
+    <div class="zonemap-actions" hidden>
+      <button type="button" class="zonemap-reset" aria-controls="einsatz-map">Übersicht</button>
+      <button type="button" class="zonemap-gesture" aria-controls="einsatz-map" aria-pressed="false">Karte bewegen</button>
+    </div>
+  </div>
+  <script type="application/json" id="einsatz-map-data">{"lat":52.4355,"lon":13.259,"places":[{"name":"Zehlendorf","lat":52.4355,"lon":13.259,"slug":"berlin-zehlendorf","url":"../berlin-zehlendorf/index.html","zone":true},{"name":"Dahlem","lat":52.457,"lon":13.29,"slug":"berlin-dahlem","url":"../berlin-dahlem/index.html","zone":true},{"name":"Nikolassee","lat":52.4313,"lon":13.2007,"slug":"berlin-nikolassee","url":"../berlin-nikolassee/index.html","zone":true},{"name":"Wannsee","lat":52.4218,"lon":13.1511,"slug":"berlin-wannsee","url":"../berlin-wannsee/index.html","zone":true},{"name":"Schlachtensee","lat":52.443,"lon":13.2114,"slug":"berlin-schlachtensee","url":"../berlin-schlachtensee/index.html","zone":true},{"name":"Lichterfelde","lat":52.4299,"lon":13.3185,"slug":"berlin-lichterfelde","url":"../berlin-lichterfelde/index.html","zone":true},{"name":"Steglitz","lat":52.456,"lon":13.3224,"slug":"berlin-steglitz","url":"../berlin-steglitz/index.html","zone":true},{"name":"Grunewald","lat":52.4912,"lon":13.265,"slug":"berlin-grunewald","url":"../berlin-grunewald/index.html","zone":true},{"name":"Teltow","lat":52.4024,"lon":13.2679,"slug":"berlin-teltow","url":"../berlin-teltow/index.html","zone":false},{"name":"Kleinmachnow","lat":52.4076,"lon":13.2232,"slug":"berlin-kleinmachnow","url":"../berlin-kleinmachnow/index.html","zone":false},{"name":"Stahnsdorf","lat":52.39,"lon":13.213,"slug":"schluesseldienst-stahnsdorf","url":"../schluesseldienst-stahnsdorf/index.html","zone":false},{"name":"Wilmersdorf","lat":52.4871,"lon":13.3195,"slug":"schluesseldienst-wilmersdorf","url":"../schluesseldienst-wilmersdorf/index.html","zone":false},{"name":"Charlottenburg","lat":52.5162,"lon":13.3041,"slug":"schluesseldienst-berlin-charlottenburg","url":"../schluesseldienst-berlin-charlottenburg/index.html","zone":false},{"name":"Tempelhof / Schöneberg","lat":52.4735,"lon":13.365,"slug":"berlin-tempelhof-schoeneberg","url":"../berlin-tempelhof-schoeneberg/index.html","zone":false}]}</script>
+  <figcaption class="zonemap-cap" hidden><span class="zonemap-leg"><i class="zonemap-dot zone"></i>Nahzone</span><span class="zonemap-leg"><i class="zonemap-dot"></i>Einsatzort</span></figcaption>
+  <p class="zonemap-provider">Kartendaten: OpenStreetMap. Beim Laden der Karte wird Ihre IP-Adresse an OpenStreetMap übermittelt.</p>
+</figure>
+<noscript><p style="color:#fff">Die Karte benötigt JavaScript. <a href="../index.html#einsatzgebiete">Orte im Einsatzgebiet</a></p></noscript>
+<script defer src="../coverage-map/coverage-map.js?v=auto"></script>
     </div>
 </div>
 
